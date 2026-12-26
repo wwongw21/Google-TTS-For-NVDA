@@ -291,7 +291,7 @@ convey the exclusion of warranty; and each file should have at least
 the "copyright" line and a pointer to where the full notice is found.
 
     Google TTS For NVDA
-    Copyright (C) 2024-2026 Dao Duc Trung <trung@ddt.one>, Nguyen Anh Duc <ducna1803@gmail.com>
+    Copyright (C) 2024-2027 Dao Duc Trung <trung@ddt.one>, Nguyen Anh Duc <ducna1803@gmail.com> and Pham Hung Vuong <hungvuong106206@gmail.com>
 
     This program is free software; you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -337,3 +337,101 @@ proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.
+
+==============================================================================
+Third-Party Software and Component Notices
+==============================================================================
+
+This add-on bundles or integrates several third-party open-source components,
+each governed by its respective license:
+
+1. Chromium WASM TTS Engine
+   - License: BSD 3-Clause "New" or "Revised" License
+   - Copyright (C) 2024 The Chromium Authors
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/WasmTtsEngine/<ENGINE_VERSION>/LICENSE
+
+2. Eigen
+   - License: Apache License, Version 2.0
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/WasmTtsEngine/<ENGINE_VERSION>/EIGEN_LICENSE
+
+3. Compact Language Detector 2 (CLD2)
+   - License: Apache License, Version 2.0
+   - Copyright (C) 2013-2014 Google Inc., CLD2Owners contributors
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/cld2/LICENSE.txt
+
+4. websocket-client
+   - License: Apache License, Version 2.0
+   - Copyright (C) 2025 engn33r
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/websocketClientRepo/LICENSE
+
+5. Google TTS Voice Catalog Metadata
+   - Notice: Google TTS Voice Catalog Notice
+   - Provenance: Metadata in voices.json is generated from Google Speech packages
+     (com.google.android.tts) to determine voice characteristics and dependencies.
+     Voice packages (.zvoice) are downloaded on demand directly from upstream
+     sources and are not distributed as part of this add-on repository.
+     All rights in third-party material and trademarks remain with their respective owners.
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/WasmTtsEngine/<ENGINE_VERSION>/VOICE_CATALOG_NOTICE.txt
+
+6. Unicode Character Database (UCD)
+   - License: Unicode License Agreement - Data Files and Software (Unicode License V3 / SPDX: Unicode-3.0)
+   - Copyright (C) 1991-2025 Unicode, Inc.
+   - Provenance: Character property definitions, script allocations, sentence terminal
+     codepoints, combining mark ranges, currency symbols, and emoji data derived
+     from Unicode 17.0.0 data tables.
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/unicode_data.py
+
+7. Unicode Common Locale Data Repository (CLDR)
+   - License: Unicode License Agreement - Data Files and Software (Unicode License V3 / SPDX: Unicode-3.0)
+   - Copyright (C) 1991-2025 Unicode, Inc.
+   - Provenance: Locale metadata, likely script subtags, unit symbols, active ISO 4217
+     currencies, Latin language exemplar characters, and supplemental normalization
+     substitutes derived from CLDR 48.2 data tables.
+   - Location: googleTtsForNvda/synthDrivers/googleTtsForNvda/unicode_data.py
+
+------------------------------------------------------------------------------
+Unicode License Agreement - Data Files and Software (Unicode License V3)
+------------------------------------------------------------------------------
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2025 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+
+SPDX-License-Identifier: Unicode-3.0
+

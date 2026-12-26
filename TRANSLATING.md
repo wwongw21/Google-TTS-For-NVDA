@@ -1,272 +1,256 @@
 # Translating Google TTS For NVDA
 
-This add-on uses NVDA's gettext layout for interface and manifest translations:
+Thank you for helping bring Google TTS to more NVDA users around the world!
 
-```text
-googleTtsForNvda/locale/<language>/LC_MESSAGES/nvda.po
-googleTtsForNvda/locale/<language>/LC_MESSAGES/nvda.mo
-googleTtsForNvda/locale/<language>/manifest.ini
-```
+Localizing this add-on involves two main parts:
+1. **Interface Strings (UI)**: Menus, settings dialogs, messages, and add-on store metadata (`nvda.po`).
+2. **User Documentation**: The user guide opened via NVDA's Add-on Help menu (`readme.html`, `readme.po`, or `readme.md`).
 
-Documentation is translated separately:
+All translation tools are built into the standalone script [`build_i18n.py`](build_i18n.py). It includes an accessible interactive menu and runs with zero external dependencies out of the box.
 
-```text
-googleTtsForNvda/doc/<language>/readme.html
-```
+---
 
-The English source-string template lives at:
+## File and Directory Structure
 
-```text
-googleTtsForNvda/locale/nvda.pot
-```
+All translation files reside within the `googleTtsForNvda/` folder:
 
-Regenerate it after adding or changing user-facing strings. See [Checking and building](#checking-and-building) for the exact commands.
+- `googleTtsForNvda/`: Add-on root folder.
+  - `locale/`: Interface string catalogs and add-on store metadata.
+    - `nvda.pot`: UI string template (extracted from source code).
+    - `<language>/`: Translation directory for your locale.
+      - `manifest.ini`: Localized add-on title and summary.
+      - `languageSort.json`: Optional custom collation or sorting rules.
+      - `LC_MESSAGES/`: Gettext message catalogs.
+        - `nvda.po`: Primary UI translation catalog (Gettext PO).
+        - `nvda.mo`: Compiled binary catalog used by NVDA (generated).
+  - `doc/`: User documentation and help guides.
+    - `readme.pot`: Documentation string template (extracted from HTML).
+    - `en/`: Base English documentation.
+      - `readme.html`: Base English help guide.
+    - `<language>/`: Localized documentation directory for your locale.
+      - `readme.html`: Localized documentation guide (displayed in NVDA).
+      - `readme.po`: Optional gettext documentation PO catalog.
+      - `readme.md`: Optional Markdown documentation source.
 
-## What each translation part means
+> [!NOTE]
+> `<language>` represents the standard NVDA locale code (for example, a two-letter language code like `<lang>` or a language and region code separated by an underscore like `<lang>_<REGION>`).
 
-Each translation part affects a different place in the add-on:
+---
 
-- Interface strings in `nvda.po` are the text users hear or see inside NVDA dialogs, settings, prompts, progress messages, errors, and Voice Manager controls.
-- `nvda.mo` is the compiled form of `nvda.po`. NVDA loads this file at runtime, so it must match the current `.po` when the translation is installed or packaged.
-- The localized `manifest.ini` provides translated add-on metadata, especially the summary and description shown by NVDA's add-on interface.
-- Translated documentation in `doc/<language>/readme.html` is the user's help page for the add-on in that language. It should explain installation, first-run behavior, settings, voice management, and any translation-specific notes in natural language.
-- `languageSort.json` is optional. It only changes the visible order of language names in Voice Manager for that locale, so users see a natural alphabetic order in their own language.
-- `nvda.pot` is not a user-facing translation. It is the English source-string template that translators use to create or update `.po` files.
+## Recommended Tools & Setup
 
-## What the i18n script does
+`build_i18n.py` runs with zero external dependencies using Python's standard library. However, installing dedicated external tools beforehand is strongly recommended because they provide faster processing, strict syntax verification, and a superior translation experience:
 
-`build_i18n.py` validates translations, extracts the English source-string template, compiles `.po` files into `.mo`, and writes localized `manifest.ini` files. It does not create translated documentation or `languageSort.json`; those files are written by translators and then validated by the script.
+- **[Poedit](https://poedit.com/)** (Recommended for UI and documentation PO files):
+  - Provides a specialized translation interface that highlights placeholders, tags, and syntax errors.
+  - Automatically bundles GNU gettext binaries (`msgfmt` and `msgmerge`), which `build_i18n.py` auto-detects for strict PO syntax verification, automatic template merging, and binary `.mo` compilation.
+- **Python Libraries** (Recommended for documentation processing):
+  ```bash
+  pip install markdown nh3 lxml pymdown-extensions mdx_truly_sane_lists mdx_gh_links
+  ```
+  - `markdown` & extensions (`pymdown-extensions`, `mdx_truly_sane_lists`, `mdx_gh_links`): High-fidelity Markdown-to-HTML conversion.
+  - `nh3`: Fast, secure HTML sanitization preserving accessibility markup (`<kbd>`, tables, IDs).
+  - `lxml`: Strict HTML/XML parser that detects unclosed tags and structural syntax errors.
+  - (Optional) `l2m4m` (`pip install l2m4m`): Converts LaTeX formulas to accessible MathML.
 
-## Translation quality
+---
 
-Whether you translate a complete locale or only a specific part, every translated part should be complete for its scope, easy for users to understand, and faithful to the source meaning. Do not omit warnings, setup steps, limitations, security notes, or compatibility notes from a translated section.
+## Quick Start Guide
 
-Use natural wording for the target language while keeping technical meaning accurate. Keep terminology consistent with the add-on UI, NVDA's own translated terms, and the surrounding documentation.
+### Step 1: Open the Interactive Menu
 
-## Starting a new language
-
-Before starting or updating a translation, sync your local source tree with the latest project changes. This helps you translate the newest source strings, manifest text, documentation, and any updated terminology instead of working from stale files.
-
-Add-on translations should use language codes that NVDA supports. In practice, this means the language has been contributed to NVDA itself, including NVDA's interface and documentation translation, and appears in NVDA's installed `locale` folder. When that is true, this add-on accepts the same locale code.
-
-Use NVDA's locale code for the target language. Examples:
-
-```text
-zh_CN  Simplified Chinese / Mainland China
-km     Khmer
-ru     Russian
-```
-
-If a language is not present in NVDA's installed locale folder yet, the add-on translation can still be prepared, but the validation script will report that the language code is not currently supported by that NVDA installation.
-
-To start the interface translation:
-
-1. Generate or refresh the source template if it is missing or stale.
-2. Create this folder:
-
-```text
-googleTtsForNvda/locale/<language>/LC_MESSAGES
-```
-
-3. Use Poedit to create `nvda.po` from `googleTtsForNvda/locale/nvda.pot`, or copy the template to:
-
-```text
-googleTtsForNvda/locale/<language>/LC_MESSAGES/nvda.po
-```
-
-4. Translate all `msgstr` entries.
-5. Translate the documentation by copying `googleTtsForNvda/doc/en/readme.html` to:
-
-```text
-googleTtsForNvda/doc/<language>/readme.html
-```
-
-When translating user documentation, check your locale's `nvda.po` and existing localized UI wording first. Reuse those exact terms for menu paths, dialog names, settings, status labels, and gesture-management wording instead of inventing synonyms. For Vietnamese, follow the terms already used in `googleTtsForNvda/locale/vi/LC_MESSAGES/nvda.po`, such as `Google TTS Cho NVDA`, `cấu hình`, `hồ sơ ngôn ngữ tự động`, `Trình quản lý giọng Google TTS`, and `Quản lý thao tác`.
-
-6. If your language needs a custom alphabetic order for language names in Voice Manager, see [Visible language sorting](#visible-language-sorting).
-7. Check or build the locale as described in [Checking and building](#checking-and-building).
-
-## Visible language sorting
-
-Voice Manager normally keeps the catalog order for language lists. If your translation needs a more natural visible order, add:
-
-```text
-googleTtsForNvda/locale/<language>/languageSort.json
-```
-
-This file is optional. It is only used to sort the language names that users see in Voice Manager. It must not change translated names, package IDs, catalog data, voice downloads, voice removal, or runtime behavior.
-
-Example:
-
-```json
-{
-  "stripPrefixes": ["Tiếng "],
-  "letterOrder": ["a", "ă", "â", "b", "c", "d", "đ"],
-  "ignoreCombiningMarks": ["grave", "acute", "tilde", "hook above", "dot below"]
-}
-```
-
-Fields:
-
-- `stripPrefixes`: visible prefixes ignored only for sorting. The prefix still appears in the UI.
-- `letterOrder`: alphabet order for this translation.
-- `ignoreCombiningMarks`: Unicode combining marks ignored while sorting.
-
-For example, Vietnamese displays `Tiếng Anh`, but sorts it internally as `Anh`. The UI must still show `Tiếng Anh`, not `anh`.
-
-If `languageSort.json` is missing, Voice Manager keeps catalog order. If the file is invalid, the translation checker reports an error. To check only this file, use the `sort` check described in [Check categories](#check-categories).
-
-## Vietnamese
-
-The Vietnamese translation is the in-tree example for a complete locale:
-
-```text
-googleTtsForNvda/locale/vi/LC_MESSAGES/nvda.po
-googleTtsForNvda/doc/vi/readme.html
-googleTtsForNvda/locale/vi/languageSort.json
-```
-
-Vietnamese generated files are:
-
-```text
-googleTtsForNvda/locale/vi/LC_MESSAGES/nvda.mo
-googleTtsForNvda/locale/vi/manifest.ini
-```
-
-When Vietnamese text names standard dialog buttons, use the same labels NVDA users hear:
-
-- `OK`: `Đồng ý`
-- `Cancel`: `Hủy bỏ`
-- `Yes`: `Có`
-- `No`: `Không`
-
-## Checking and building
-
-After adding or changing user-facing source strings, regenerate the source-string template:
-
-```powershell
-python build_i18n.py --extract-template
-```
-
-On WSL/Linux, use `python3` instead of `python`:
-
-```bash
-python3 build_i18n.py --extract-template
-```
-
-After editing a translation, check it first:
-
-```powershell
-python build_i18n.py --check --language <language>
-```
-
-```bash
-python3 build_i18n.py --check --language <language>
-```
-
-If your translation tool already saved synchronized `.po` and `.mo` files, this check is the normal use of `build_i18n.py` for the interface translation. If the `.mo` file or localized `manifest.ini` should be generated by the script, run:
-
-```powershell
-python build_i18n.py --language <language>
-```
-
-```bash
-python3 build_i18n.py --language <language>
-```
-
-In non-interactive mode, `--all-languages` checks or builds every language folder currently present in:
-
-```text
-googleTtsForNvda/locale
-```
-
-For Vietnamese specifically, replace `<language>` with `vi`.
-
-`build.bat` runs `python build_i18n.py --all-languages` automatically before packaging the add-on, so packaging does not stop at the interactive menu. `build.sh`, the WSL/Linux equivalent of `build.bat`, does the same thing with `python3 build_i18n.py --all-languages`.
-
-For the interactive numbered menu, run:
+In your terminal or command prompt, run:
 
 ```powershell
 python build_i18n.py
 ```
 
-```bash
-python3 build_i18n.py
-```
-
-The menu opens by default when no arguments are provided. `python build_i18n.py --menu` is still accepted when you want to request it explicitly. The menu lists broad choices first: all add-on locales before individual locales, and default/all checks before individual check categories. It also lets you choose check-only or build mode and has a separate option to generate the source string template.
-
-## Check categories
-
-Available checks:
-
-- `language`: verifies the language code exists in NVDA's locale folder, when available.
-- `manifest`: verifies translated manifest summary and description.
-- `docs`: verifies `doc/<language>/readme.html` exists.
-- `ui`: verifies all Python `_()` strings and manifest strings have translations. This is included in the default checks.
-- `placeholders`: verifies placeholders such as `{runtime}` and `{size:.1f}` match between `msgid` and `msgstr`.
-- `sort`: verifies optional `locale/<language>/languageSort.json` files are valid.
-- `obsolete`: reports active `msgid` entries in `nvda.po` that no longer exist in the current source strings.
-
-By default, the script runs `language`, `manifest`, `docs`, `ui`, `placeholders`, `sort`, and `obsolete`. `--strict` is kept for compatibility; UI strings are already checked by default.
-
-Examples:
-
-```powershell
-python build_i18n.py --check --language vi --checks manifest
-python build_i18n.py --check --language vi --checks docs
-python build_i18n.py --check --language vi --checks ui
-python build_i18n.py --check --language vi --checks sort
-python build_i18n.py --check --language vi --checks obsolete
-python build_i18n.py --check --language vi --checks manifest,docs,ui
-python build_i18n.py --check --language vi --checks all
-```
-
-Strict mode is still accepted for translation review workflows. Missing `msgstr` entries are reported with the first source locations where each string appears:
-
-```powershell
-python build_i18n.py --check --strict
-python build_i18n.py --check --strict --language vi
-```
-
-The check fails when:
-
-- The selected add-on locale folder does not exist.
-- The language code is not present in NVDA's installed locale folder, when available.
-- The localized `locale/<language>/manifest.ini` file is missing in check-only mode.
-- The localized `doc/<language>/readme.html` file is missing.
-- A manifest translation is missing from `nvda.po`.
-- A current Python `_()` or manifest source string is missing from `nvda.po` or has an empty `msgstr`.
-- `nvda.po` contains an active `msgid` that no longer exists in the current Python `_()` strings or manifest strings.
-- Python-style placeholders such as `{runtime}` or `{package}` do not match between `msgid` and `msgstr`.
-- The optional `locale/<language>/languageSort.json` file is present but has invalid JSON or invalid sorting fields.
-- The `.po` file cannot be parsed.
-
-Poedit may keep old strings as commented `#~ msgid` entries. Those are ignored by this checker. Only active `msgid` entries are treated as obsolete source strings.
-
-Language codes are normalized, so `Vi` and `vi` both select `locale/vi`.
-
-## NVDA locale folders
-
-The script validates language codes against NVDA's installed locale folders when they exist:
+This opens an accessible numbered menu:
 
 ```text
-C:\Program Files\NVDA\locale
-C:\Program Files (x86)\NVDA\locale
+Google TTS For NVDA translation tools
+
+Task:
+  1. Check or build UI translations (nvda.mo, manifest.ini)
+  2. Generate UI string template (locale\nvda.pot)
+  3. Update UI PO files from the template (locale\<lang>\LC_MESSAGES\nvda.po)
+  4. Check or build documentation translations (doc\<lang>\readme.html)
+  5. Generate documentation string template (doc\readme.pot)
+  6. Update documentation PO files from the template (doc\<lang>\readme.po)
+  7. Convert documentation HTML to Markdown (doc\<lang>\readme.html -> readme.md)
+  8. Convert documentation Markdown to HTML (doc\<lang>\readme.md -> readme.html)
+  0. Exit
 ```
 
-If NVDA is installed somewhere else, provide the locale folder explicitly:
+**Navigation tips:**
+- Type a number and press <kbd>Enter</kbd> to choose an action.
+- Choose `0` at the main menu to exit, or enter `0` in any submenu to return to the previous menu.
+- All prompts require pressing <kbd>Enter</kbd>, allowing screen reader users to review or edit input before confirming.
+
+---
+
+### Step 2: Translate Interface Strings (UI)
+
+1. **Create or update your language files:**
+   - In the menu, select `3. Update UI PO files from the template`.
+   - Choose your language from the list, or choose the manual entry option to enter your NVDA locale code.
+   - The tool updates `googleTtsForNvda/locale/nvda.pot` from source code, then merges it into `googleTtsForNvda/locale/<language>/LC_MESSAGES/nvda.po`.
+2. **Translate the strings:**
+   - Open `nvda.po` in Poedit (recommended) or any UTF-8 text editor.
+   - Fill in the translated text for each string in `msgstr`.
+   - Translate the add-on `summary` and `description` headers near the top of the file.
+3. **Validate and build:**
+   - In the menu, select `1. Check or build UI translations`.
+   - Choose your language (or `1. All addon locales`).
+   - Select check mode: enter `1` for default checks (or choose a specific check category).
+   - Select action: choose `2. Build generated files` (or `1. Check only` to validate without writing files).
+   - The tool validates syntax, compiles `googleTtsForNvda/locale/<language>/LC_MESSAGES/nvda.mo`, and writes `googleTtsForNvda/locale/<language>/manifest.ini`.
+
+---
+
+### Step 3: Translate User Documentation
+
+Choose one of three workflows according to your preference:
+
+#### Option A: Gettext PO (Recommended)
+1. In the menu, select `6. Update documentation PO files from the template` and choose your language. This updates `doc/readme.pot` from the base English guide and merges it into `googleTtsForNvda/doc/<language>/readme.po`.
+2. Translate `readme.po` using Poedit.
+3. In the menu, select `4. Check or build documentation translations`:
+   - Choose your language.
+   - Select check mode: enter `1` for default doc checks.
+   - Select action: choose `2. Build generated files` to compile `googleTtsForNvda/doc/<language>/readme.html`.
+
+#### Option B: Markdown
+1. In the menu, select `7. Convert documentation HTML to Markdown`:
+   - Choose `en` to convert the base English guide to `googleTtsForNvda/doc/en/readme.md`, then copy this file to `googleTtsForNvda/doc/<language>/readme.md`.
+2. Translate the Markdown content in any UTF-8 text editor.
+3. In the menu, select `8. Convert documentation Markdown to HTML` (or select task `4` with action `2. Build generated files`) to compile `googleTtsForNvda/doc/<language>/readme.html`.
+
+#### Option C: Direct HTML
+1. Copy `googleTtsForNvda/doc/en/readme.html` to `googleTtsForNvda/doc/<language>/readme.html`.
+2. Translate the text inside the HTML tags directly, keeping all tags, attributes, and formatting intact.
+3. In the menu, select `4. Check or build documentation translations`:
+   - Choose your language.
+   - Select check mode: enter `1` for default doc checks.
+   - Select action: choose `1. Check only` to verify HTML syntax and structure.
+
+---
+
+## Translation Guidelines & Conventions
+
+To ensure translations work reliably and sound natural with NVDA:
+
+1. **Preserve Variables & Placeholders Exactly:**
+   - Never translate placeholders like `{name}`, `{version}`, `{runtime}`, `%s`, or `%(key)s`.
+   - Leave them in your translation exactly as they appear in the source string (for example, `"Found {count} voices"` must retain `{count}`).
+2. **Preserve HTML Tags and Links:**
+   - Keep tags like `<kbd>...</kbd>`, `<code>...</code>`, and `<strong>...</strong>` intact.
+   - Do not translate URLs in `<a href="...">` links.
+3. **Use Official NVDA Terminology:**
+   - Match the standard terminology NVDA uses in your language for core concepts (such as Synthesizer, Voice, Rate, Pitch, Volume, Add-on Store, Input Gestures).
+4. **Right-to-Left (RTL) Languages:**
+   - For RTL languages (such as Arabic, Hebrew, or Persian), the build script automatically configures `dir="rtl"` in generated documentation HTML.
+
+---
+
+## Submitting Your Translation with GitHub Desktop
+
+GitHub Desktop provides full keyboard shortcut navigation on Windows, making it accessible with screen readers. Once your translations are complete and verified:
+
+1. **Clone your fork in GitHub Desktop:**
+   - Open GitHub Desktop and press <kbd>Ctrl+Shift+O</kbd> (or press <kbd>Alt</kbd>, then navigate to **File** > **Clone repository...**).
+   - Select your fork of `Google-TTS-For-NVDA` (or switch to the **URL** tab with <kbd>Tab</kbd> and paste the repository URL).
+   - Set the local directory and press <kbd>Enter</kbd> to clone.
+2. **Create a new branch:**
+   - Press <kbd>Ctrl+Shift+N</kbd> (or press <kbd>Alt</kbd>, then navigate to **Branch** > **New branch...**).
+   - Type a descriptive branch name (for example, `i18n-<language>`) and press <kbd>Enter</kbd>.
+3. **Add and verify your translated files:**
+   - Place your translated files in their respective directories:
+     - `googleTtsForNvda/locale/<language>/`
+     - `googleTtsForNvda/doc/<language>/`
+   - Run `python build_i18n.py` to ensure all UI catalogs and documentation build without errors.
+4. **Review and commit your changes:**
+   - Switch to GitHub Desktop and press <kbd>Ctrl+1</kbd> to focus the **Changes** list.
+   - Use the arrow keys and <kbd>Space</kbd> to verify that your modified or added files are selected.
+   - Press <kbd>Ctrl+G</kbd> to move directly to the **Summary** input field.
+   - Enter a concise title (for example: `Add <language> translation` or `Update <language> translation`).
+   - Press <kbd>Ctrl+Enter</kbd> to commit your changes.
+5. **Publish and submit a Pull Request:**
+   - Press <kbd>Ctrl+P</kbd> to push your commits and publish the branch to GitHub.
+   - Press <kbd>Ctrl+R</kbd> (or navigate to **Branch** > **Create pull request**) to open the Pull Request creation page in your web browser.
+   - Review your pull request title and description, then press <kbd>Enter</kbd> on the **Create pull request** button.
+
+> [!TIP]
+> If you do not use GitHub Desktop or Git, you can also open an **Issue** on the repository and attach your translated `nvda.po` and documentation file.
+
+---
+
+## Command-Line (CLI) Reference
+
+If you prefer running commands directly or are integrating with automated scripts:
 
 ```powershell
-python build_i18n.py --check --strict --language vi --nvda-locale-dir "D:\NVDA\locale"
+# UI translation commands
+python build_i18n.py --extract-template              # Extract UI source strings to locale/nvda.pot
+python build_i18n.py --update-po -l <language>       # Update or initialize locale/<lang>/LC_MESSAGES/nvda.po
+python build_i18n.py --check -l <language>           # Validate UI translations without writing files
+python build_i18n.py --build-ui -l <language>        # Compile nvda.mo and manifest.ini
+python build_i18n.py --build-ui --all-languages      # Build UI translations for all locales
+
+# Documentation translation commands
+python build_i18n.py --extract-doc-template          # Extract doc strings to doc/readme.pot
+python build_i18n.py --update-doc-po -l <language>   # Update or initialize doc/<lang>/readme.po
+python build_i18n.py --check-docs -l <language>      # Validate documentation syntax and tags
+python build_i18n.py --build-docs -l <language>      # Build doc/<lang>/readme.html from readme.po or readme.md
+python build_i18n.py --build-docs --all-languages    # Build documentation for all locales
+
+# Format conversion commands
+python build_i18n.py --html-to-md -l <language>      # Convert doc readme.html -> readme.md
+python build_i18n.py --md-to-html -l <language>      # Convert doc readme.md -> readme.html
+
+# Additional options
+python build_i18n.py --menu                          # Explicitly open the interactive numbered menu
+python build_i18n.py --check -l <language> --nvda-locale-dir "C:\Program Files\NVDA\locale"  # Custom NVDA locale path
+python build_i18n.py --update-po -l <language> --msgmerge "path/to/msgmerge.exe"             # Custom gettext path
 ```
 
-You can pass `--nvda-locale-dir` more than once when you need to validate against multiple NVDA installations.
+### Validation Check Categories
+`build_i18n.py` groups validation checks into specific categories:
+- `language`: Validates that the language code is recognized in NVDA's official locale directory.
+- `manifest`: Verifies `summary` and `description` are translated and written to `manifest.ini`.
+- `docs`: Verifies documentation exists and RTL direction (`dir="rtl"`) is configured correctly.
+- `ui`: Verifies that UI strings have non-empty translations.
+- `placeholders`: Verifies HTML tags, links (`<a> href`), and Python placeholders (`{name}`, `%s`, `%(key)s`) match the source.
+- `sort`: Validates syntax and schema of optional `languageSort.json`.
+- `obsolete`: Flags old source strings in `.po` files no longer present in the template.
+- `fuzzy`: Reports fuzzy translation entries (`#, fuzzy`) needing review.
+- `all`: Runs all available checks across UI and documentation.
 
-On WSL, NVDA itself is installed on the Windows side, not inside the Linux filesystem. WSL can usually still read it through the `/mnt/c` mount, so point `--nvda-locale-dir` at the Windows install from WSL:
+**Default check scopes:**
+- **UI check** (`--check` / Task 1): `language`, `manifest`, `ui`, `placeholders`, `sort`, `obsolete`, `fuzzy`.
+- **Documentation check** (`--check-docs` / Task 4): `language`, `docs`, `placeholders`, `obsolete`, `fuzzy`.
 
-```bash
-python3 build_i18n.py --check --strict --language vi --nvda-locale-dir "/mnt/c/Program Files/NVDA/locale"
+**Filtering checks on the command line:**
+```powershell
+python build_i18n.py --check -l <language> --checks manifest,ui,fuzzy
+python build_i18n.py --check-docs -l <language> --checks docs,placeholders
 ```
 
-`build.sh` does this automatically: it checks whether `/mnt/c/Program Files/NVDA/locale` exists and, if so, passes it as `--nvda-locale-dir` before running `--all-languages`. If that path is not found (a different Windows drive letter, a portable NVDA install, or a non-WSL Linux machine with no Windows side at all), `build_i18n.py` prints `[WARN] NVDA locale folder was not found; language-code support check is skipped.` and continues without failing the build.
+---
+
+## Advanced Options
+
+### Custom Alphabetical Sorting (`languageSort.json`)
+By default, language lists in Voice Manager follow catalog order. If your language requires custom alphabetical collation rules (for example, ignoring grammatical prefixes or handling accented letters in specific positions), you can optionally add `googleTtsForNvda/locale/<language>/languageSort.json`:
+
+```json
+{
+  "stripPrefixes": ["LanguagePrefix "],
+  "letterOrder": ["a", "b", "c"],
+  "ignoreCombiningMarks": ["acute", "grave", "tilde"]
+}
+```
+Field rules:
+- `letterOrder` (required): A non-empty list of unique characters or substrings defining collation sequence.
+- `stripPrefixes` (optional): A list of prefix strings to strip prior to alphabetical sorting.
+- `ignoreCombiningMarks` (optional): A list of combining mark names (such as `"acute"`, `"grave"`, `"tilde"`) to ignore when comparing characters.

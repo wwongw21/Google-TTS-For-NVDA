@@ -4,7 +4,7 @@
 _wsdump.py
 websocket - WebSocket client library for Python
 
-Copyright 2025 engn33r
+Copyright 2026 engn33r
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -29,7 +29,7 @@ import time
 import zlib
 from urllib.parse import urlparse
 
-import websocket
+from . import ABNF, WebSocketException, create_connection, enableTrace
 
 try:
     import readline  # noqa: F401
@@ -37,16 +37,7 @@ except ImportError:
     pass
 
 
-def get_encoding() -> str:
-    encoding = getattr(sys.stdin, "encoding", "")
-    if not encoding:
-        return "utf-8"
-    else:
-        return encoding.lower()
-
-
-OPCODE_DATA = (websocket.ABNF.OPCODE_TEXT, websocket.ABNF.OPCODE_BINARY)
-ENCODING = get_encoding()
+OPCODE_DATA = (ABNF.OPCODE_TEXT, ABNF.OPCODE_BINARY)
 
 
 class VAction(argparse.Action):
@@ -69,7 +60,9 @@ class VAction(argparse.Action):
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="WebSocket Simple Dump Tool")
     parser.add_argument(
-        "url", metavar="ws_url", help="websocket url. ex. ws://echo.websocket.events/"
+        "url",
+        metavar="ws_url",
+        help="websocket url. ex. ws://websockets.chilkat.io/wsChilkatEcho.ashx",
     )
     parser.add_argument("-p", "--proxy", help="proxy url. ex. http://127.0.0.1:8080")
     parser.add_argument(
@@ -104,15 +97,8 @@ def parse_args() -> argparse.Namespace:
 
 
 class RawInput:
-    def raw_input(self, prompt: str = "") -> str:
-        line = input(prompt)
-
-        if ENCODING and ENCODING != "utf-8" and not isinstance(line, str):
-            line = line.decode(ENCODING).encode("utf-8")
-        elif isinstance(line, str):
-            line = line.encode("utf-8")
-
-        return line
+    def raw_input(self, prompt: str = "") -> bytes:
+        return input(prompt).encode("utf-8")
 
 
 class InteractiveConsole(RawInput, code.InteractiveConsole):
@@ -123,7 +109,7 @@ class InteractiveConsole(RawInput, code.InteractiveConsole):
         sys.stdout.write("\n> ")
         sys.stdout.flush()
 
-    def read(self) -> str:
+    def read(self) -> bytes:
         return self.raw_input("> ")
 
 
@@ -133,7 +119,7 @@ class NonInteractive(RawInput):
         sys.stdout.write("\n")
         sys.stdout.flush()
 
-    def read(self) -> str:
+    def read(self) -> bytes:
         return self.raw_input("")
 
 
@@ -141,7 +127,7 @@ def main() -> None:
     start_time = time.time()
     args = parse_args()
     if args.verbose > 1:
-        websocket.enableTrace(True)
+        enableTrace(True)
     options = {}
     if args.proxy:
         p = urlparse(args.proxy)
@@ -156,7 +142,7 @@ def main() -> None:
         opts = {"cert_reqs": ssl.CERT_NONE, "check_hostname": False}
     if args.headers:
         options["header"] = list(map(str.strip, args.headers.split(",")))
-    ws = websocket.create_connection(args.url, sslopt=opts, **options)
+    ws = create_connection(args.url, sslopt=opts, **options)
     if args.raw:
         console = NonInteractive()
     else:
@@ -166,16 +152,14 @@ def main() -> None:
     def recv() -> tuple:
         try:
             frame = ws.recv_frame()
-        except websocket.WebSocketException:
-            return websocket.ABNF.OPCODE_CLOSE, ""
-        if not frame:
-            raise websocket.WebSocketException(f"Not a valid frame {frame}")
-        elif frame.opcode in OPCODE_DATA:
+        except WebSocketException:
+            return ABNF.OPCODE_CLOSE, ""
+        if frame.opcode in OPCODE_DATA:
             return frame.opcode, frame.data
-        elif frame.opcode == websocket.ABNF.OPCODE_CLOSE:
+        elif frame.opcode == ABNF.OPCODE_CLOSE:
             ws.send_close()
             return frame.opcode, ""
-        elif frame.opcode == websocket.ABNF.OPCODE_PING:
+        elif frame.opcode == ABNF.OPCODE_PING:
             ws.pong(frame.data)
             return frame.opcode, frame.data
 
@@ -185,7 +169,7 @@ def main() -> None:
         while True:
             opcode, data = recv()
             msg = None
-            if opcode == websocket.ABNF.OPCODE_TEXT and isinstance(data, bytes):
+            if opcode == ABNF.OPCODE_TEXT and isinstance(data, bytes):
                 data = str(data, "utf-8")
             if (
                 isinstance(data, bytes) and len(data) > 2 and data[:2] == b"\037\213"
@@ -206,7 +190,7 @@ def main() -> None:
                 data = repr(data)
 
             if args.verbose:
-                msg = f"{websocket.ABNF.OPCODE_MAP.get(opcode)}: {data}"
+                msg = f"{ABNF.OPCODE_MAP.get(opcode)}: {data}"
             else:
                 msg = data
 
@@ -216,7 +200,7 @@ def main() -> None:
                 else:
                     console.write(msg)
 
-            if opcode == websocket.ABNF.OPCODE_CLOSE:
+            if opcode == ABNF.OPCODE_CLOSE:
                 break
 
     thread = threading.Thread(target=recv_ws)

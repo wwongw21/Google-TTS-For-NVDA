@@ -1,0 +1,1691 @@
+# Tradução para português do Brasil do Google TTS Para NVDA.
+# Copyright (C) 2026 Nguyen Anh Duc, Dao Duc Trung e Pham Hung Vuong.
+# Vitor Bruski <vrivrivb123@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Google TTS For NVDA 1.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-10-12 00:00-0300\n"
+"Last-Translator: Vitor Bruski <vrivrivb123@gmail.com>\n"
+"Language-Team: Português do Brasil <vrivrivb123@gmail.com>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: globalPlugins/googleTtsForNvda/settings.py:413
+msgid "&Automatically check for add-on updates when NVDA starts"
+msgstr ""
+"&Verificar automaticamente se há atualizações do complemento ao iniciar o "
+"NVDA"
+
+#: globalPlugins/googleTtsForNvda/settings.py:421
+msgid "&Check for updates..."
+msgstr "&Buscar atualizações..."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:574
+#: globalPlugins/googleTtsForNvda/uiUtils.py:700
+msgid "&Close"
+msgstr "&Fechar"
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:573
+msgid "&Copy link"
+msgstr "&Copiar link"
+
+#: globalPlugins/googleTtsForNvda/settings.py:428
+msgid "&Donate..."
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:217
+msgid "&Download checked voice packages"
+msgstr "&Baixar os pacotes de voz marcados"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:497
+msgid "&Download online installer"
+msgstr "&Baixar o instalador online"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:162
+msgid "&Filter by language:"
+msgstr "Filtrar por &idioma:"
+
+#: globalPlugins/googleTtsForNvda/settings.py:298
+msgid "&Keep Google TTS browser runtime ready in the background"
+msgstr ""
+"&Manter o ambiente de execução do navegador do Google TTS pronto em segundo "
+"plano"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:499
+msgid "&Maybe later"
+msgstr "Tal&vez mais tarde"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:498
+msgid "&Open Microsoft WebView2 page"
+msgstr "&Abrir a página do Microsoft WebView2"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:134
+msgid "&Open voice packages folder"
+msgstr "Abrir a &pasta de pacotes de voz"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:358
+msgid "&Pauses"
+msgstr "&Pausas"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:133
+msgid "&Refresh"
+msgstr "&Atualizar"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:200
+msgid "&Remove checked voice packages"
+msgstr "&Remover os pacotes de voz marcados"
+
+#: globalPlugins/googleTtsForNvda/settings.py:310
+msgid "&Use automatic language profiles"
+msgstr "&Usar perfis de idioma automáticos"
+
+#: globalPlugins/googleTtsForNvda/settings.py:338
+msgid "&Use this language profile"
+msgstr "Usar &este perfil de idioma"
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:699
+msgid "&View payment methods"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1438
+msgid ""
+"A file system error occurred while managing voice packages. Check the voice "
+"packages folder and try again."
+msgstr ""
+"Ocorreu um erro do sistema de arquivos ao gerenciar os pacotes de voz. "
+"Verifique a pasta de pacotes de voz e tente novamente."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1486
+msgid "A voice package operation is still running."
+msgstr "Ainda há uma operação com pacotes de voz em andamento."
+
+#: globalPlugins/googleTtsForNvda/settings.py:418
+msgid "Add-on update status"
+msgstr "Estado da atualização do complemento"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:104
+msgid "Albanian"
+msgstr "Albanês"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:240
+msgid "All"
+msgstr "Todos"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1264
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1447
+msgid "An unexpected error occurred while managing voice packages."
+msgstr "Ocorreu um erro inesperado ao gerenciar os pacotes de voz."
+
+#: synthDrivers/googleTtsForNvda/catalog.py:347
+msgid "another version"
+msgstr "outra versão"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:37
+msgid "Arabic"
+msgstr "Árabe"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:38
+msgid "Assamese"
+msgstr "Assamês"
+
+#: globalPlugins/googleTtsForNvda/settings.py:329
+msgid "Automatic language &profile:"
+msgstr "&Perfil de idioma automático:"
+
+#: globalPlugins/googleTtsForNvda/settings.py:308
+#: globalPlugins/googleTtsForNvda/settings.py:333
+msgid "Automatic language profile"
+msgstr "Perfil de idioma automático"
+
+#: globalPlugins/googleTtsForNvda/settings.py:1078
+msgid ""
+"Automatic language profiles are off. Google TTS uses NVDA's normal Speech "
+"Settings for voice, variant, rate, pitch, volume, capitals, and spelling."
+msgstr ""
+"Os perfis de idioma automáticos estão desativados. O Google TTS usa as "
+"configurações de fala normais do NVDA para voz, variante, velocidade, tom, "
+"volume, maiúsculas e soletração."
+
+#: globalPlugins/googleTtsForNvda/settings.py:406
+#: synthDrivers/googleTtsForNvda/__init__.py:388
+msgid "Automatic language profiles status"
+msgstr "Estado dos perfis de idioma automáticos"
+
+#: globalPlugins/googleTtsForNvda/settings.py:1084
+msgid ""
+"Automatic language profiles use the selected installed language profiles. If "
+"only one language is selected, that profile is used for every sentence."
+msgstr ""
+"Os perfis de idioma automáticos usam os perfis de idioma instalados que "
+"estiverem selecionados. Se apenas um idioma estiver selecionado, esse perfil "
+"será usado em todas as frases."
+
+#: globalPlugins/googleTtsForNvda/settings.py:1148
+msgid ""
+"Automatic language profiles were disabled because no languages are selected."
+msgstr ""
+"Os perfis de idioma automáticos foram desativados porque nenhum idioma está "
+"selecionado."
+
+#: globalPlugins/googleTtsForNvda/settings.py:414
+msgid "Automatically check for add-on updates when NVDA starts"
+msgstr ""
+"Verificar automaticamente se há atualizações do complemento ao iniciar o NVDA"
+
+#: globalPlugins/googleTtsForNvda/settings.py:693
+#: globalPlugins/googleTtsForNvda/settings.py:695
+msgid "Available"
+msgstr "Disponível"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:484
+msgid "Available to download"
+msgstr "Disponível para baixar"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:481
+msgid "Available. Required by {count} downloadable packages"
+msgstr "Disponível. Pacotes disponíveis para baixar que o exigem: {count}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:473
+msgid "Available. Required package is installed: {dependency}"
+msgstr "Disponível. O pacote necessário está instalado: {dependency}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:476
+msgid "Available. Requires package: {dependency}"
+msgstr "Disponível. Requer o pacote: {dependency}"
+
+#: globalPlugins/googleTtsForNvda/settings.py:304
+msgid "Background browser runtime status"
+msgstr "Estado do ambiente de execução do navegador em segundo plano"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:40
+msgid "Bengali (Bangladesh)"
+msgstr "Bengali (Bangladesh)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:41
+msgid "Bengali (India)"
+msgstr "Bengali (Índia)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:42
+msgid "Bodo"
+msgstr "Bodo"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:43
+msgid "Bosnian"
+msgstr "Bósnio"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:39
+msgid "Bulgarian"
+msgstr "Búlgaro"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:315
+msgid "Cancelling Google TTS For NVDA update download..."
+msgstr "Cancelando o download da atualização do Google TTS Para NVDA..."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:117
+msgid "Cantonese"
+msgstr "Cantonês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:44
+msgid "Catalan"
+msgstr "Catalão"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:170
+msgid "Check &all voice packages"
+msgstr "Marcar &todos os pacotes de voz"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:375
+msgid "Checking for Google TTS For NVDA updates..."
+msgstr "Verificando se há atualizações do Google TTS Para NVDA..."
+
+#: globalPlugins/googleTtsForNvda/settings.py:286
+msgid "Chromium browser &runtime:"
+msgstr "&Ambiente de execução do navegador Chromium:"
+
+#: globalPlugins/googleTtsForNvda/settings.py:283
+#: globalPlugins/googleTtsForNvda/settings.py:291
+msgid "Chromium browser runtime"
+msgstr "Ambiente de execução do navegador Chromium"
+
+#: globalPlugins/googleTtsForNvda/settings.py:294
+msgid "Chromium browser runtime status"
+msgstr "Estado do ambiente de execução do navegador Chromium"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:425
+msgid ""
+"Could not check for Google TTS For NVDA updates. Check your internet "
+"connection and try again."
+msgstr ""
+"Não foi possível verificar se há atualizações do Google TTS Para NVDA. "
+"Verifique sua conexão com a internet e tente novamente."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:441
+msgid ""
+"Could not check for Google TTS For NVDA updates. The update response was not "
+"understood."
+msgstr ""
+"Não foi possível verificar se há atualizações do Google TTS Para NVDA porque "
+"a resposta de atualização não foi compreendida."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:608
+msgid ""
+"Could not download the Google TTS For NVDA update. Check your internet "
+"connection and try again."
+msgstr ""
+"Não foi possível baixar a atualização do Google TTS Para NVDA. Verifique sua "
+"conexão com a internet e tente novamente."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:622
+msgid ""
+"Could not download the Google TTS For NVDA update. The download result was "
+"not understood."
+msgstr ""
+"Não foi possível baixar a atualização do Google TTS Para NVDA porque o "
+"resultado do download não foi compreendido."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1436
+msgid ""
+"Could not download the voice package. Check your internet connection and try "
+"again."
+msgstr ""
+"Não foi possível baixar o pacote de voz. Verifique sua conexão com a "
+"internet e tente novamente."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1422
+msgid ""
+"Could not write to the voice packages folder. Check folder permissions and "
+"try again."
+msgstr ""
+"Não foi possível gravar na pasta de pacotes de voz. Verifique as permissões "
+"da pasta e tente novamente."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:68
+msgid "Croatian"
+msgstr "Croata"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:111
+msgid ""
+"Current Google TTS For NVDA version: {version}. An automatic update check is "
+"running in the background. Manual checking will be available when it "
+"finishes."
+msgstr ""
+"Versão atual do Google TTS Para NVDA: {version}. Uma verificação automática "
+"de atualizações está em execução em segundo plano. A verificação manual "
+"ficará disponível quando ela terminar."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:127
+msgid ""
+"Current Google TTS For NVDA version: {version}. Automatic update checks are "
+"off. Google TTS For NVDA will not check the next time NVDA starts. You can "
+"still check manually."
+msgstr ""
+"Versão atual do Google TTS Para NVDA: {version}. A verificação automática de "
+"atualizações está desativada. O Google TTS Para NVDA não fará a verificação "
+"na próxima vez que o NVDA for iniciado. Você ainda pode verificar "
+"manualmente."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:122
+msgid ""
+"Current Google TTS For NVDA version: {version}. Automatic update checks are "
+"on. Google TTS For NVDA will check once the next time NVDA starts. You can "
+"also check manually."
+msgstr ""
+"Versão atual do Google TTS Para NVDA: {version}. A verificação automática de "
+"atualizações está ativada. O Google TTS Para NVDA fará uma verificação na "
+"próxima vez que o NVDA for iniciado. Você também pode verificar manualmente."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:116
+msgid ""
+"Current Google TTS For NVDA version: {version}. Checking for updates now."
+msgstr ""
+"Versão atual do Google TTS Para NVDA: {version}. Verificando se há "
+"atualizações agora."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:47
+msgid "Czech"
+msgstr "Tcheco"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:49
+msgid "Danish"
+msgstr "Dinamarquês"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:378
+msgid "Do not shorten"
+msgstr "Não encurtar"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:51
+msgid "Dogri"
+msgstr "Dogri"
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:688
+msgid "Donate to Google TTS For NVDA"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:117
+msgid "Download"
+msgstr "Baixar"
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:570
+msgid "Download address"
+msgstr "Endereço de download"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:2737
+msgid "Download or remove Google TTS For NVDA voice packages"
+msgstr "Baixe ou remova pacotes de voz do Google TTS Para NVDA"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1057
+msgid ""
+"Download required voice packages?\n"
+"Selected: {selected}\n"
+"Also download packages required by your selection: {dependencies}"
+msgstr ""
+"Baixar os pacotes de voz necessários?\n"
+"Selecionados: {selected}\n"
+"Baixar também os pacotes exigidos pela sua seleção: {dependencies}"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:183
+msgid ""
+"Download size: {size}. Minimum NVDA version: {minimumVersion}. Last tested "
+"NVDA version: {lastTestedVersion}.\n"
+"\n"
+"Changes in this version:\n"
+"{changes}"
+msgstr ""
+"Tamanho do download: {size}. Versão mínima do NVDA: {minimumVersion}. Última "
+"versão do NVDA testada: {lastTestedVersion}.\n"
+"\n"
+"Alterações desta versão:\n"
+"{changes}"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:235
+msgid "Download status"
+msgstr "Estado do download"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:215
+msgid "Downloadable voice packages"
+msgstr "Pacotes de voz disponíveis para baixar"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1166
+msgid "Downloaded {count} voice packages."
+msgstr "Pacotes de voz baixados: {count}."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1164
+msgid "Downloaded {package}."
+msgstr "{package} foi baixado."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1155
+msgid ""
+"Downloaded {succeeded} of {total} packages. Could not download: {failList}. "
+"First error: {reason}"
+msgstr ""
+"Pacotes baixados: {succeeded} de {total}. Não foi possível baixar: "
+"{failList}. Primeiro erro: {reason}"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:218
+msgid "Downloading Google TTS For NVDA update"
+msgstr "Baixando a atualização do Google TTS Para NVDA"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:229
+msgid "Downloading Google TTS For NVDA {version}."
+msgstr "Baixando o Google TTS Para NVDA {version}."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:274
+msgid ""
+"Downloading Google TTS For NVDA {version}: {percent}% ({received} of "
+"{total})."
+msgstr ""
+"Baixando o Google TTS Para NVDA {version}: {percent}% ({received} de "
+"{total})."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1186
+msgid "Downloading voice packages..."
+msgstr "Baixando os pacotes de voz..."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1099
+msgid "Downloading {current}/{total}: {package}"
+msgstr "Baixando {current}/{total}: {package}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1089
+msgid ""
+"Downloading {current}/{total}: {package}, overall {percent} percent complete"
+msgstr ""
+"Baixando {current}/{total}: {package}; progresso total: {percent} por cento"
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:627
+#: synthDrivers/googleTtsForNvda/voice_store.py:667
+msgid "Downloading {package}."
+msgstr "Baixando {package}."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:90
+msgid "Dutch"
+msgstr "Holandês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:53
+msgid "English (Australia)"
+msgstr "Inglês (Austrália)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:55
+msgid "English (India)"
+msgstr "Inglês (Índia)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:56
+msgid "English (Nigeria)"
+msgstr "Inglês (Nigéria)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:54
+msgid "English (UK)"
+msgstr "Inglês (Reino Unido)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:57
+msgid "English (US)"
+msgstr "Inglês (Estados Unidos)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:60
+msgid "Estonian"
+msgstr "Estoniano"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:62
+msgid "Filipino"
+msgstr "Filipino"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:212
+msgid "Filter downloadable voice packages by language"
+msgstr "Filtrar por idioma os pacotes de voz disponíveis para baixar"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:195
+msgid "Filter installed voice packages by language"
+msgstr "Filtrar por idioma os pacotes de voz instalados"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:61
+msgid "Finnish"
+msgstr "Finlandês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:89
+msgid "Flemish"
+msgstr "Flamengo"
+
+#: globalPlugins/googleTtsForNvda/settings.py:702
+#: globalPlugins/googleTtsForNvda/settings.py:705
+msgid "found"
+msgstr "encontrado"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:63
+msgid "French (Canada)"
+msgstr "Francês (Canadá)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:64
+msgid "French (France)"
+msgstr "Francês (França)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:50
+msgid "German"
+msgstr "Alemão"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:1186
+#: globalPlugins/googleTtsForNvda/__init__.py:2687
+#: globalPlugins/googleTtsForNvda/__init__.py:468
+#: globalPlugins/googleTtsForNvda/settings.py:220
+#: globalPlugins/googleTtsForNvda/settings.py:570
+#: globalPlugins/googleTtsForNvda/uiUtils.py:313
+#: globalPlugins/googleTtsForNvda/uiUtils.py:437
+#: globalPlugins/googleTtsForNvda/uiUtils.py:496
+#: globalPlugins/googleTtsForNvda/uiUtils.py:560
+#: globalPlugins/googleTtsForNvda/uiUtils.py:586
+#: globalPlugins/googleTtsForNvda/uiUtils.py:593 manifest.ini:summary
+#: synthDrivers/googleTtsForNvda/__init__.py:355
+#: synthDrivers/googleTtsForNvda/__init__.py:723
+#: synthDrivers/googleTtsForNvda/__init__.py:787
+msgid "Google TTS For NVDA"
+msgstr "Google TTS Para NVDA"
+
+#: synthDrivers/googleTtsForNvda/catalog.py:359
+msgid ""
+"Google TTS For NVDA could not be loaded because the WASM TTS Engine library "
+"is incomplete.\n"
+"\n"
+"Reinstall Google TTS For NVDA with the complete WASM TTS Engine library."
+msgstr ""
+"Não foi possível carregar o Google TTS Para NVDA porque a biblioteca do "
+"motor WASM TTS está incompleta.\n"
+"\n"
+"Reinstale o Google TTS Para NVDA com a biblioteca completa do motor WASM TTS."
+
+#: synthDrivers/googleTtsForNvda/catalog.py:354
+msgid ""
+"Google TTS For NVDA could not be loaded because the WASM TTS Engine library "
+"is missing.\n"
+"\n"
+"Reinstall Google TTS For NVDA with the included WASM TTS Engine library."
+msgstr ""
+"Não foi possível carregar o Google TTS Para NVDA porque a biblioteca do "
+"motor WASM TTS está ausente.\n"
+"\n"
+"Reinstale o Google TTS Para NVDA com a biblioteca do motor WASM TTS incluída."
+
+#: synthDrivers/googleTtsForNvda/catalog.py:348
+msgid ""
+"Google TTS For NVDA could not be loaded because the WASM TTS Engine version "
+"is not supported.\n"
+"\n"
+"This add-on supports WASM TTS Engine version {supported}, but found: "
+"{found}.\n"
+"\n"
+"Install a Google TTS For NVDA package that includes the supported WASM TTS "
+"Engine."
+msgstr ""
+"Não foi possível carregar o Google TTS Para NVDA porque a versão do motor "
+"WASM TTS não é compatível.\n"
+"\n"
+"Este complemento é compatível com a versão {supported} do motor WASM TTS, "
+"mas foi encontrada a versão: {found}.\n"
+"\n"
+"Instale um pacote do Google TTS Para NVDA que inclua o motor WASM TTS "
+"compatível."
+
+#: synthDrivers/googleTtsForNvda/catalog.py:363
+msgid ""
+"Google TTS For NVDA could not be loaded because the WASM TTS Engine voice "
+"catalog could not be read.\n"
+"\n"
+"Reinstall Google TTS For NVDA with a supported WASM TTS Engine library."
+msgstr ""
+"Não foi possível carregar o Google TTS Para NVDA porque não foi possível ler "
+"o catálogo de vozes do motor WASM TTS.\n"
+"\n"
+"Reinstale o Google TTS Para NVDA com uma biblioteca compatível do motor WASM "
+"TTS."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:1792
+msgid ""
+"Google TTS For NVDA could not find its speech page in the Chromium browser "
+"runtime."
+msgstr ""
+"O Google TTS Para NVDA não conseguiu encontrar sua página de fala no "
+"ambiente de execução do navegador Chromium."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2427
+msgid "Google TTS For NVDA could not finish loading the browser speech engine."
+msgstr ""
+"O Google TTS Para NVDA não conseguiu terminar de carregar o motor de fala do "
+"navegador."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2541
+#: synthDrivers/googleTtsForNvda/bridge.py:2686
+msgid "Google TTS For NVDA could not speak this text."
+msgstr "O Google TTS Para NVDA não conseguiu falar este texto."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2119
+msgid "Google TTS For NVDA could not start its local browser bridge."
+msgstr ""
+"O Google TTS Para NVDA não conseguiu iniciar sua ponte local com o navegador."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:497
+#: synthDrivers/googleTtsForNvda/__init__.py:1678
+#: synthDrivers/googleTtsForNvda/__init__.py:194
+#: synthDrivers/googleTtsForNvda/__init__.py:786
+#: synthDrivers/googleTtsForNvda/bridge.py:2680
+msgid ""
+"Google TTS For NVDA could not start speech in the Chromium browser runtime."
+msgstr ""
+"O Google TTS Para NVDA não conseguiu iniciar a fala no ambiente de execução "
+"do navegador Chromium."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:700
+msgid "Google TTS For NVDA is already checking for updates."
+msgstr "O Google TTS Para NVDA já está verificando se há atualizações."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:689
+msgid ""
+"Google TTS For NVDA is free, open-source software, and donations are "
+"completely optional.\n"
+"\n"
+"Contributions go to the maintainer to support ongoing development, "
+"compatibility updates, and releases. When sending a transfer, please include "
+"the note \"{memo}\" so it is easy to identify.\n"
+"\n"
+"Choose Open PayPal link to donate through PayPal in your browser. Choose "
+"View payment methods to see bank transfer details for Vietnam, the US, and "
+"international SWIFT on GitHub."
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2259
+msgid "Google TTS For NVDA is not connected to the Chromium browser runtime."
+msgstr ""
+"O Google TTS Para NVDA não está conectado ao ambiente de execução do "
+"navegador Chromium."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:453
+msgid "Google TTS For NVDA is up to date. Current version: {version}."
+msgstr "O Google TTS Para NVDA está atualizado. Versão atual: {version}."
+
+#: globalPlugins/googleTtsForNvda/settings.py:564
+msgid ""
+"Google TTS For NVDA is using the selected Chromium browser runtime now. To "
+"change it safely, switch to another synthesizer first.\n"
+"\n"
+"Choose OK to open Select Synthesizer. Choose Cancel to keep the current "
+"Chromium browser runtime."
+msgstr ""
+"O Google TTS Para NVDA está usando agora o ambiente de execução do navegador "
+"Chromium selecionado. Para alterá-lo com segurança, mude antes para outro "
+"sintetizador.\n"
+"\n"
+"Escolha OK para abrir Selecionar Sintetizador. Escolha Cancelar para manter "
+"o ambiente de execução do navegador Chromium atual."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:68
+msgid "Google TTS For NVDA update"
+msgstr "Atualização do Google TTS Para NVDA"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:170
+msgid "Google TTS For NVDA update available"
+msgstr "Atualização disponível do Google TTS Para NVDA"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:666
+msgid ""
+"Google TTS For NVDA update installation was cancelled or did not complete."
+msgstr ""
+"A instalação da atualização do Google TTS Para NVDA foi cancelada ou não foi "
+"concluída."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:404
+msgid ""
+"Google TTS For NVDA updates cannot be installed in the Windows Store version "
+"of NVDA."
+msgstr ""
+"As atualizações do Google TTS Para NVDA não podem ser instaladas na versão "
+"do NVDA da Loja do Windows."
+
+#: globalPlugins/googleTtsForNvda/settings.py:120
+msgid "Google TTS For NVDA will use {runtime} as its Chromium browser runtime."
+msgstr ""
+"O Google TTS Para NVDA usará o {runtime} como seu ambiente de execução do "
+"navegador Chromium."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:175
+msgid ""
+"Google TTS For NVDA {version} is available. You are using {currentVersion}.\n"
+"\n"
+"Choose Yes to download and install this update."
+msgstr ""
+"O Google TTS Para NVDA {version} está disponível. Você está usando a versão "
+"{currentVersion}.\n"
+"\n"
+"Escolha Sim para baixar e instalar esta atualização."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1454
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1487
+#: globalPlugins/googleTtsForNvda/voiceManager.py:598
+#: globalPlugins/googleTtsForNvda/voiceManager.py:603
+#: globalPlugins/googleTtsForNvda/voiceManager.py:72
+msgid "Google TTS Voice Manager"
+msgstr "Gerenciador de vozes do Google TTS"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:2736
+msgid "Google TTS Voice Manager..."
+msgstr "Gerenciador de vozes do Google TTS..."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:52
+msgid "Greek"
+msgstr "Grego"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:65
+msgid "Gujarati"
+msgstr "Guzerate"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:66
+msgid "Hebrew"
+msgstr "Hebraico"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:67
+msgid "Hindi"
+msgstr "Híndi"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:69
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:71
+msgid "Icelandic"
+msgstr "Islandês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:70
+msgid "Indonesian"
+msgstr "Indonésio"
+
+#: globalPlugins/googleTtsForNvda/settings.py:1076
+msgid ""
+"Install at least one language voice package to use automatic language "
+"profiles."
+msgstr ""
+"Instale pelo menos um pacote de voz de um idioma para usar os perfis de "
+"idioma automáticos."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:116
+msgid "Installed"
+msgstr "Instalados"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:198
+msgid "Installed voice packages"
+msgstr "Pacotes de voz instalados"
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:680
+msgid "Installed {package}."
+msgstr "{package} foi instalado."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:72
+msgid "Italian"
+msgstr "Italiano"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:73
+msgid "Japanese"
+msgstr "Japonês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:74
+msgid "Javanese"
+msgstr "Javanês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:76
+msgid "Kannada"
+msgstr "Canarim"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:79
+msgid "Kashmiri"
+msgstr "Caxemira"
+
+#: globalPlugins/googleTtsForNvda/settings.py:300
+msgid "Keep Google TTS browser runtime ready in the background"
+msgstr ""
+"Manter o ambiente de execução do navegador do Google TTS pronto em segundo "
+"plano"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:75
+msgid "Khmer"
+msgstr "Khmer"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:78
+msgid "Konkani"
+msgstr "Concani"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:77
+msgid "Korean"
+msgstr "Coreano"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:226
+msgid "Language"
+msgstr "Idioma"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:81
+msgid "Latvian"
+msgstr "Letão"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:80
+msgid "Lithuanian"
+msgstr "Lituano"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:82
+msgid "Maithili"
+msgstr "Maithili"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:86
+msgid "Malay"
+msgstr "Malaio"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:83
+msgid "Malayalam"
+msgstr "Malaiala"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:45
+msgid "Mandarin Chinese (China)"
+msgstr "Chinês mandarim (China)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:46
+msgid "Mandarin Chinese (Taiwan)"
+msgstr "Chinês mandarim (Taiwan)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:84
+msgid "Manipuri"
+msgstr "Manipuri"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:85
+msgid "Marathi"
+msgstr "Marati"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:490
+msgid ""
+"Microsoft Edge is available, but Microsoft Edge WebView2 Runtime is not "
+"available.\n"
+"\n"
+"Google TTS For NVDA needs WebView2 when Microsoft Edge is the Chromium "
+"browser runtime. NVDA will keep using the previous synthesizer until "
+"WebView2 is installed.\n"
+"\n"
+"Choose Download online installer to download Microsoft's Evergreen "
+"Bootstrapper. Choose Open Microsoft WebView2 page if you need an offline "
+"installer or a fixed-version package."
+msgstr ""
+"O Microsoft Edge está disponível, mas o ambiente de execução do Microsoft "
+"Edge WebView2 não está.\n"
+"\n"
+"O Google TTS Para NVDA precisa do WebView2 quando o Microsoft Edge é o "
+"ambiente de execução do navegador Chromium. O NVDA continuará usando o "
+"sintetizador anterior até que o WebView2 seja instalado.\n"
+"\n"
+"Escolha Baixar o instalador online para baixar o Evergreen Bootstrapper da "
+"Microsoft. Escolha Abrir a página do Microsoft WebView2 se você precisar de "
+"um instalador offline ou de um pacote de versão fixa."
+
+#: globalPlugins/googleTtsForNvda/settings.py:542
+msgid ""
+"Microsoft Edge was found, but Microsoft Edge WebView2 Runtime was not found. "
+"Keeping the current Google TTS For NVDA Chromium browser runtime setting."
+msgstr ""
+"O Microsoft Edge foi encontrado, mas o ambiente de execução do Microsoft "
+"Edge WebView2 não foi. A configuração atual do ambiente de execução do "
+"navegador Chromium do Google TTS Para NVDA será mantida."
+
+#: globalPlugins/googleTtsForNvda/__init__.py:489
+msgid "Microsoft Edge WebView2 Runtime is needed"
+msgstr "É necessário o ambiente de execução do Microsoft Edge WebView2"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:520
+msgid ""
+"Microsoft Edge WebView2 Runtime was not found. Install it before using "
+"Microsoft Edge as the Google TTS For NVDA Chromium browser runtime."
+msgstr ""
+"O ambiente de execução do Microsoft Edge WebView2 não foi encontrado. "
+"Instale-o antes de usar o Microsoft Edge como ambiente de execução do "
+"navegador Chromium do Google TTS Para NVDA."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:1602
+msgid ""
+"Microsoft Edge WebView2 Runtime was not found. Install or repair Microsoft "
+"Edge WebView2 Runtime before using Microsoft Edge as the Google TTS For NVDA "
+"Chromium browser runtime."
+msgstr ""
+"O ambiente de execução do Microsoft Edge WebView2 não foi encontrado. "
+"Instale ou repare o ambiente de execução do Microsoft Edge WebView2 antes de "
+"usar o Microsoft Edge como ambiente de execução do navegador Chromium do "
+"Google TTS Para NVDA."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1123
+msgid "Missing required package: {dependency}"
+msgstr "Falta o pacote necessário: {dependency}"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:88
+msgid "Nepali"
+msgstr "Nepalês"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:182
+msgid "No change log is available for this update."
+msgstr "Não há registro de alterações disponível para esta atualização."
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:619
+msgid "No download link is available for voice package {package}."
+msgstr "Não há link de download disponível para o pacote de voz {package}."
+
+#: synthDrivers/googleTtsForNvda/__init__.py:503
+msgid ""
+"No Google TTS For NVDA voice packages are installed. Open Google TTS Voice "
+"Manager to download a voice package."
+msgstr ""
+"Nenhum pacote de voz do Google TTS Para NVDA está instalado. Abra o "
+"Gerenciador de vozes do Google TTS para baixar um pacote de voz."
+
+#: globalPlugins/googleTtsForNvda/__init__.py:459
+msgid ""
+"No Google TTS For NVDA voices are installed.\n"
+"\n"
+"Press OK to open Google TTS Voice Manager and download a voice package.\n"
+"Press Cancel to keep using your current synthesizer for now.\n"
+"\n"
+"You can also open Voice Manager later from NVDA Menu > Tools > Google TTS "
+"Voice Manager, or press NVDA+Ctrl+Shift+G."
+msgstr ""
+"Nenhuma voz do Google TTS Para NVDA está instalada.\n"
+"\n"
+"Pressione OK para abrir o Gerenciador de vozes do Google TTS e baixar um "
+"pacote de voz.\n"
+"Pressione Cancelar para continuar usando seu sintetizador atual por "
+"enquanto.\n"
+"\n"
+"Você também pode abrir o Gerenciador de vozes mais tarde em Menu do NVDA > "
+"Ferramentas > Gerenciador de vozes do Google TTS, ou pressionar "
+"NVDA+Ctrl+Shift+G."
+
+#: globalPlugins/googleTtsForNvda/__init__.py:453
+msgid ""
+"No installed Google TTS For NVDA voices can be used.\n"
+"\n"
+"Press OK to open Google TTS Voice Manager and install another voice "
+"package.\n"
+"Press Cancel to keep using your current synthesizer for now."
+msgstr ""
+"Nenhuma das vozes instaladas do Google TTS Para NVDA pode ser usada.\n"
+"\n"
+"Pressione OK para abrir o Gerenciador de vozes do Google TTS e instalar "
+"outro pacote de voz.\n"
+"Pressione Cancelar para continuar usando seu sintetizador atual por enquanto."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:582
+msgid ""
+"No supported Chromium browser runtime was found. Install Google Chrome, "
+"Microsoft Edge, or Brave, or set CHROME_PATH, EDGE_PATH, or BRAVE_PATH to a "
+"browser executable."
+msgstr ""
+"Nenhum ambiente de execução compatível do navegador Chromium foi encontrado. "
+"Instale o Google Chrome, o Microsoft Edge ou o Brave, ou defina CHROME_PATH, "
+"EDGE_PATH ou BRAVE_PATH com o caminho do executável de um navegador."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1042
+msgid "No voice packages are checked for download."
+msgstr "Nenhum pacote de voz está marcado para download."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1197
+msgid "No voice packages are checked for removal."
+msgstr "Nenhum pacote de voz está marcado para remoção."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:87
+msgid "Norwegian Bokmål"
+msgstr "Norueguês bokmål"
+
+#: globalPlugins/googleTtsForNvda/settings.py:702
+#: globalPlugins/googleTtsForNvda/settings.py:705
+msgid "not found"
+msgstr "não encontrado"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:442
+#: globalPlugins/googleTtsForNvda/voiceManager.py:470
+msgid "Not supported by the bundled engine"
+msgstr "Não compatível com o motor incluído"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:445
+msgid "Not usable. Missing required package: {dependency}"
+msgstr "Não utilizável. Falta o pacote necessário: {dependency}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:449
+msgid "Not usable. Required package is not usable: {dependency}"
+msgstr "Não utilizável. O pacote necessário não pode ser usado: {dependency}"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:91
+msgid "Odia"
+msgstr "Oriá"
+
+#: globalPlugins/googleTtsForNvda/settings.py:601
+msgid ""
+"Off. Google TTS For NVDA will start the browser runtime only when you choose "
+"Google TTS as the current synthesizer."
+msgstr ""
+"Desativado. O Google TTS Para NVDA iniciará o ambiente de execução do "
+"navegador somente quando você escolher o Google TTS como sintetizador atual."
+
+#: globalPlugins/googleTtsForNvda/settings.py:608
+msgid ""
+"On. After you press OK or Apply, Google TTS For NVDA can keep the browser "
+"runtime ready in the background. This may use more memory and keep runtime "
+"files open until you turn it off or exit NVDA."
+msgstr ""
+"Ativado. Depois que você pressionar OK ou Aplicar, o Google TTS Para NVDA "
+"poderá manter o ambiente de execução do navegador pronto em segundo plano. "
+"Isso pode aumentar o uso de memória e manter arquivos do ambiente de "
+"execução abertos até você desativar a opção ou sair do NVDA."
+
+#: globalPlugins/googleTtsForNvda/settings.py:605
+msgid ""
+"On. Google TTS For NVDA is the current synthesizer, so no separate "
+"background browser runtime will be started."
+msgstr ""
+"Ativado. O Google TTS Para NVDA é o sintetizador atual, portanto nenhum "
+"ambiente de execução do navegador separado será iniciado em segundo plano."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:698
+msgid "Open &PayPal link"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/__init__.py:2810
+msgid "Opens the Google TTS For NVDA settings."
+msgstr "Abre as configurações do Google TTS Para NVDA."
+
+#: globalPlugins/googleTtsForNvda/__init__.py:2805
+msgid "Opens the Google TTS Voice Manager."
+msgstr "Abre o Gerenciador de vozes do Google TTS."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:227
+msgid "Package"
+msgstr "Pacote"
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:717
+msgid "Payment methods address"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:709
+msgid "PayPal address"
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:93
+msgid "Polish"
+msgstr "Polonês"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:94
+msgid "Portuguese (Brazil)"
+msgstr "Português (Brasil)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:95
+msgid "Portuguese (Portugal)"
+msgstr "Português (Portugal)"
+
+#: globalPlugins/googleTtsForNvda/settings.py:322
+msgid "Preferred profile &language:"
+msgstr "&Idioma do perfil preferido:"
+
+#: globalPlugins/googleTtsForNvda/settings.py:326
+msgid "Preferred profile language"
+msgstr "Idioma do perfil preferido"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:236
+msgid "Preparing the update download..."
+msgstr "Preparando o download da atualização..."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:126
+msgid "Progress"
+msgstr "Progresso"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:92
+msgid "Punjabi"
+msgstr "Panjabi"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:123
+msgid "Ready."
+msgstr "Pronto."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1213
+msgid "Remove voice package {package}?"
+msgstr "Remover o pacote de voz {package}?"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1217
+msgid ""
+"Remove {count} packages?\n"
+"Selected: {selected}\n"
+"Also remove packages that depend on your selection: {dependents}"
+msgstr ""
+"Remover {count} pacotes?\n"
+"Selecionados: {selected}\n"
+"Remover também os pacotes que dependem da sua seleção: {dependents}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1228
+msgid ""
+"Remove {count} packages?\n"
+"{packages}"
+msgstr ""
+"Remover {count} pacotes?\n"
+"{packages}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1319
+msgid "Removed {count} voice packages."
+msgstr "Pacotes de voz removidos: {count}."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1317
+msgid "Removed {package}."
+msgstr "{package} foi removido."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1308
+msgid ""
+"Removed {succeeded} of {total} packages. Could not remove: {failList}. First "
+"error: {reason}"
+msgstr ""
+"Pacotes removidos: {succeeded} de {total}. Não foi possível remover: "
+"{failList}. Primeiro erro: {reason}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1331
+msgid "Removing voice packages..."
+msgstr "Removendo os pacotes de voz..."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:96
+msgid "Romanian"
+msgstr "Romeno"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:97
+msgid "Russian"
+msgstr "Russo"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:98
+msgid "Sanskrit"
+msgstr "Sânscrito"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:99
+msgid "Santali"
+msgstr "Santali"
+
+#: globalPlugins/googleTtsForNvda/settings.py:1083
+msgid ""
+"Select at least one language profile to use automatic language profiles."
+msgstr ""
+"Selecione pelo menos um perfil de idioma para usar os perfis de idioma "
+"automáticos."
+
+#: globalPlugins/googleTtsForNvda/settings.py:706
+msgid ""
+"Selected Chromium browser runtime: {runtime}. Microsoft Edge: {edgeStatus}. "
+"Microsoft Edge WebView2 Runtime: {webView2Status}."
+msgstr ""
+"Ambiente de execução do navegador Chromium selecionado: {runtime}. Microsoft "
+"Edge: {edgeStatus}. Ambiente de execução do Microsoft Edge WebView2: "
+"{webView2Status}."
+
+#: globalPlugins/googleTtsForNvda/settings.py:715
+msgid ""
+"Selected Chromium browser runtime: {runtime}. {browser}: {browserStatus}."
+msgstr ""
+"Ambiente de execução do navegador Chromium selecionado: {runtime}. "
+"{browser}: {browserStatus}."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:105
+msgid "Serbian"
+msgstr "Sérvio"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:383
+msgid "Shorten all pauses"
+msgstr "Encurtar todas as pausas"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:381
+msgid "Shorten at end of text only"
+msgstr "Encurtar somente no fim do texto"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:100
+msgid "Sindhi"
+msgstr "Sindi"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:101
+msgid "Sinhala"
+msgstr "Cingalês"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:229
+msgid "Size"
+msgstr "Tamanho"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:102
+msgid "Slovak"
+msgstr "Eslovaco"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:103
+msgid "Slovenian"
+msgstr "Esloveno"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:58
+msgid "Spanish (Spain)"
+msgstr "Espanhol (Espanha)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:59
+msgid "Spanish (US)"
+msgstr "Espanhol (Estados Unidos)"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:124
+#: globalPlugins/googleTtsForNvda/voiceManager.py:232
+msgid "Status"
+msgstr "Estado"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:106
+msgid "Sundanese"
+msgstr "Sundanês"
+
+#: globalPlugins/googleTtsForNvda/settings.py:427
+msgid "Support the add-on"
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:108
+msgid "Swahili"
+msgstr "Suaíli"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:107
+msgid "Swedish"
+msgstr "Sueco"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:109
+msgid "Tamil"
+msgstr "Tâmil"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:110
+msgid "Telugu"
+msgstr "Télugo"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:111
+msgid "Thai"
+msgstr "Tailandês"
+
+#: synthDrivers/googleTtsForNvda/bridge.py:896
+msgid ""
+"The browser profile used by Google TTS For NVDA is already in use. Restart "
+"NVDA, or close any leftover supported Chromium browser helper processes."
+msgstr ""
+"O perfil de navegador usado pelo Google TTS Para NVDA já está em uso. "
+"Reinicie o NVDA ou feche os processos auxiliares restantes de navegadores "
+"Chromium compatíveis."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1048
+msgid ""
+"The checked voice packages are not supported by the bundled Google TTS "
+"engine."
+msgstr ""
+"Os pacotes de voz marcados não são compatíveis com o motor do Google TTS "
+"incluído."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:1746
+#: synthDrivers/googleTtsForNvda/bridge.py:2083
+msgid ""
+"The Chromium browser runtime closed before Google TTS For NVDA was ready."
+msgstr ""
+"O ambiente de execução do navegador Chromium foi fechado antes de o Google "
+"TTS Para NVDA estar pronto."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2276
+#: synthDrivers/googleTtsForNvda/bridge.py:2323
+msgid "The Chromium browser runtime connection closed unexpectedly."
+msgstr ""
+"A conexão com o ambiente de execução do navegador Chromium foi encerrada "
+"inesperadamente."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2306
+msgid "The Chromium browser runtime did not respond in time."
+msgstr "O ambiente de execução do navegador Chromium não respondeu a tempo."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2112
+msgid "The Chromium browser runtime did not start in time."
+msgstr "O ambiente de execução do navegador Chromium não foi iniciado a tempo."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:1725
+msgid "The Chromium browser runtime is not ready yet."
+msgstr "O ambiente de execução do navegador Chromium ainda não está pronto."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2334
+msgid "The Chromium browser runtime reported an error while preparing speech."
+msgstr ""
+"O ambiente de execução do navegador Chromium relatou um erro ao preparar a "
+"fala."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2328
+msgid "The Chromium browser runtime reported an error while processing speech."
+msgstr ""
+"O ambiente de execução do navegador Chromium relatou um erro ao processar a "
+"fala."
+
+#: globalPlugins/googleTtsForNvda/settings.py:179
+msgid ""
+"The Chromium browser runtime was left unchanged because Google TTS For NVDA "
+"is still the current synthesizer."
+msgstr ""
+"O ambiente de execução do navegador Chromium não foi alterado porque o "
+"Google TTS Para NVDA ainda é o sintetizador atual."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:566
+msgid ""
+"The download page could not be opened. Please visit this address manually:"
+msgstr ""
+"Não foi possível abrir a página de download. Acesse este endereço "
+"manualmente:"
+
+#: synthDrivers/googleTtsForNvda/__init__.py:512
+msgid ""
+"The installed Google TTS For NVDA voice packages do not include any voices "
+"this engine can use. Open Google TTS Voice Manager to install another voice "
+"package."
+msgstr ""
+"Os pacotes de voz instalados do Google TTS Para NVDA não incluem nenhuma voz "
+"que este motor possa usar. Abra o Gerenciador de vozes do Google TTS para "
+"instalar outro pacote de voz."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:677
+msgid ""
+"The last usable voice package was kept because Google TTS For NVDA is still "
+"the current synthesizer."
+msgstr ""
+"O último pacote de voz utilizável foi mantido porque o Google TTS Para NVDA "
+"ainda é o sintetizador atual."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:592
+msgid "The link could not be copied to the clipboard."
+msgstr "Não foi possível copiar o link para a área de transferência."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:585
+msgid "The link was copied to the clipboard."
+msgstr "O link foi copiado para a área de transferência."
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:716
+msgid ""
+"The payment methods page could not be opened. Please visit this address "
+"manually:"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:708
+msgid ""
+"The PayPal link could not be opened. Please visit this address manually:"
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/uiUtils.py:457
+msgid "The Select Synthesizer dialog could not be opened."
+msgstr "Não foi possível abrir a caixa de diálogo Selecionar Sintetizador."
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:653
+msgid ""
+"The update was downloaded, but NVDA could not start the add-on installer."
+msgstr ""
+"A atualização foi baixada, mas o NVDA não conseguiu iniciar o instalador de "
+"complementos."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1424
+msgid ""
+"The voice package file could not be found. Refresh the list and try again."
+msgstr ""
+"Não foi possível encontrar o arquivo do pacote de voz. Atualize a lista e "
+"tente novamente."
+
+#: synthDrivers/googleTtsForNvda/bridge.py:2437
+#: synthDrivers/googleTtsForNvda/bridge.py:2447
+msgid ""
+"This voice package is not installed. Open Google TTS Voice Manager to "
+"install it."
+msgstr ""
+"Este pacote de voz não está instalado. Abra o Gerenciador de vozes do Google "
+"TTS para instalá-lo."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1022
+#: synthDrivers/googleTtsForNvda/bridge.py:2442
+msgid "This voice package is not supported by the bundled Google TTS engine."
+msgstr ""
+"Este pacote de voz não é compatível com o motor do Google TTS incluído."
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:112
+msgid "Turkish"
+msgstr "Turco"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:113
+msgid "Ukrainian"
+msgstr "Ucraniano"
+
+#: globalPlugins/googleTtsForNvda/settings.py:695
+msgid "Unavailable"
+msgstr "Indisponível"
+
+#: globalPlugins/googleTtsForNvda/updateGui.py:194
+msgid "Update information"
+msgstr "Informações da atualização"
+
+#: globalPlugins/googleTtsForNvda/settings.py:412
+msgid "Updates"
+msgstr "Atualizações"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:114
+msgid "Urdu (India)"
+msgstr "Urdu (Índia)"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:115
+msgid "Urdu (Pakistan)"
+msgstr "Urdu (Paquistão)"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:466
+msgid "Usable"
+msgstr "Utilizável"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:463
+msgid "Usable. Required by {count} installed packages"
+msgstr "Utilizável. Pacotes instalados que o exigem: {count}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:459
+msgid "Usable. Requires {dependency}"
+msgstr "Utilizável. Requer {dependency}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:455
+msgid "Usable. Requires {dependency}; required by {count} installed packages"
+msgstr ""
+"Utilizável. Requer {dependency}; exigido por {count} pacotes instalados"
+
+#: globalPlugins/googleTtsForNvda/settings.py:311
+msgid "Use automatic language profiles"
+msgstr "Usar perfis de idioma automáticos"
+
+#: manifest.ini:description
+msgid ""
+"Use Google's WASM text-to-speech voices locally through a supported Chromium "
+"browser runtime such as Google Chrome, Microsoft Edge, or Brave as an NVDA "
+"synthesizer. Google TTS For NVDA is an independent, open-source "
+"accessibility project. It is not affiliated with, sponsored by, or endorsed "
+"by Google LLC. Google is a trademark of Google LLC."
+msgstr ""
+"Permite usar localmente as vozes de texto para fala do Google baseadas em "
+"WASM por meio de um ambiente de execução de navegador Chromium compatível, "
+"como Google Chrome, Microsoft Edge ou Brave, e empregá-las como sintetizador "
+"do NVDA. O Google TTS Para NVDA é um projeto de acessibilidade independente "
+"e de código aberto. Não é afiliado ao Google LLC nem conta com seu "
+"patrocínio ou endosso. Google é uma marca comercial do Google LLC."
+
+#: globalPlugins/googleTtsForNvda/settings.py:339
+msgid "Use this language profile"
+msgstr "Usar este perfil de idioma"
+
+#: manifest.ini:changelog
+msgid ""
+"Version 1.1:\n"
+"- Synchronized speech progress with audio playback for more accurate Say All "
+"tracking and interruption, and made multi-sentence reading and pause "
+"shortening smoother and cleaner.\n"
+"- Improved high-speed speech and pitch quality on SeaNet and Lemonbalm "
+"voices, enabled 8 additional Lemonbalm voice packages (168 usable packages "
+"in total), and unified localized language names and sorting across NVDA.\n"
+"- Updated multilingual text handling to Unicode 18.0 and CLDR 49 for more "
+"accurate punctuation, emoji, writing-system, and automatic language profile "
+"support.\n"
+"- Strengthened security by blocking external web origins from local browser "
+"communication and enforcing stricter HTTPS and download checks for voice "
+"packages and add-on updates.\n"
+"- Improved audio and browser runtime stability (including bypassing system "
+"proxies for local speech), updated compatibility for NVDA 2027.1, and added "
+"an optional Donate... button in add-on settings.\n"
+"- Upgraded the bundled WASM TTS engine to version 20261110.1 and websocket-"
+"client to 1.10.0, and updated translations."
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:116
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+#: globalPlugins/googleTtsForNvda/__init__.py:1179
+msgid ""
+"Voice dictionary preferences are unavailable while automatic language "
+"profiles are enabled.\n"
+"\n"
+"Google TTS For NVDA may switch between several profile variants while "
+"speaking, so NVDA cannot know which single variant voice dictionary to "
+"edit.\n"
+"\n"
+"Open the Google TTS For NVDA category in NVDA Settings and turn off "
+"automatic language profiles, then open Voice dictionary again."
+msgstr ""
+"As preferências do dicionário da voz não estão disponíveis enquanto os "
+"perfis de idioma automáticos estiverem ativados.\n"
+"\n"
+"O Google TTS Para NVDA pode alternar entre variantes de vários perfis "
+"durante a fala, portanto o NVDA não tem como saber qual dicionário da voz de "
+"uma única variante deve editar.\n"
+"\n"
+"Abra a categoria Google TTS Para NVDA nas Configurações do NVDA e desative "
+"os perfis de idioma automáticos; em seguida, abra novamente o dicionário da "
+"voz."
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:78
+msgid "Voice package downloads must remain on a secure HTTPS connection."
+msgstr ""
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1453
+msgid "Voice package operation failed: {message}"
+msgstr "A operação com o pacote de voz falhou: {message}"
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:668
+msgid ""
+"Voice package {package} did not pass verification after download. Please try "
+"downloading it again."
+msgstr ""
+"O pacote de voz {package} não passou na verificação após o download. Tente "
+"baixá-lo novamente."
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:686
+msgid "Voice package {package} did not pass verification after import."
+msgstr "O pacote de voz {package} não passou na verificação após a importação."
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:64
+msgid "Voice package {package} is larger than the supported download limit."
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:58
+msgid ""
+"Voice package {package} must be downloaded over a secure HTTPS connection."
+msgstr ""
+
+#: synthDrivers/googleTtsForNvda/__init__.py:3637
+msgid ""
+"Voice settings are managed by automatic language profiles. Open the Google "
+"TTS For NVDA category in NVDA Settings to configure them."
+msgstr ""
+"As configurações de voz são gerenciadas pelos perfis de idioma automáticos. "
+"Abra a categoria Google TTS Para NVDA nas Configurações do NVDA para "
+"configurá-las."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:228
+msgid "Voices"
+msgstr "Vozes"
+
+#: globalPlugins/googleTtsForNvda/settings.py:137
+msgid ""
+"Waiting for you to switch away from Google TTS For NVDA before changing the "
+"Chromium browser runtime."
+msgstr ""
+"Aguardando que você mude do Google TTS Para NVDA para outro sintetizador "
+"antes de alterar o ambiente de execução do navegador Chromium."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:642
+msgid ""
+"Waiting for you to switch away from Google TTS For NVDA before removing the "
+"last usable voice package."
+msgstr ""
+"Aguardando que você mude do Google TTS Para NVDA para outro sintetizador "
+"antes de remover o último pacote de voz utilizável."
+
+#: globalPlugins/googleTtsForNvda/settings.py:693
+msgid "WebView2 Runtime missing"
+msgstr "Ambiente de execução do WebView2 ausente"
+
+#: synthDrivers/googleTtsForNvda/language_utils.py:48
+msgid "Welsh"
+msgstr "Galês"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:612
+msgid ""
+"You are about to remove the last usable voice package. After it is removed, "
+"Google TTS For NVDA will not have any voices available until you download "
+"another package.\n"
+"\n"
+"Packages to remove, including dependent packages: {packages}\n"
+"\n"
+"Choose Yes to remove these packages. Choose No to keep them installed."
+msgstr ""
+"Você está prestes a remover o último pacote de voz utilizável. Depois que "
+"ele for removido, o Google TTS Para NVDA não terá nenhuma voz disponível até "
+"você baixar outro pacote.\n"
+"\n"
+"Pacotes que serão removidos, incluindo os pacotes dependentes: {packages}\n"
+"\n"
+"Escolha Sim para remover esses pacotes. Escolha Não para mantê-los "
+"instalados."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:625
+msgid ""
+"You are about to remove the last usable voice package. Google TTS For NVDA "
+"is currently selected as your synthesizer, so it needs at least one voice to "
+"keep speaking.\n"
+"\n"
+"Packages to remove, including dependent packages: {packages}\n"
+"\n"
+"Choose Yes to open Select Synthesizer and switch first. Choose No to keep "
+"this package installed."
+msgstr ""
+"Você está prestes a remover o último pacote de voz utilizável. O Google TTS "
+"Para NVDA está selecionado no momento como seu sintetizador, portanto ele "
+"precisa de pelo menos uma voz para continuar falando.\n"
+"\n"
+"Pacotes que serão removidos, incluindo os pacotes dependentes: {packages}\n"
+"\n"
+"Escolha Sim para abrir Selecionar Sintetizador e mudar antes. Escolha Não "
+"para manter este pacote instalado."
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:304
+msgid ""
+"{installed} installed voice packages, {available} available to download - "
+"Google TTS Voice Manager"
+msgstr ""
+"Pacotes de voz instalados: {installed}; disponíveis para baixar: {available} "
+"— Gerenciador de vozes do Google TTS"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:300
+msgid ""
+"{installed} installed voice packages, {available} available to download."
+msgstr ""
+"Pacotes de voz instalados: {installed}; disponíveis para baixar: {available}."
+
+#: globalPlugins/googleTtsForNvda/settings.py:61
+msgid "{language} ({count} voices)"
+msgstr "{language} ({count} vozes)"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1175
+msgid "{message} Also downloaded required packages: {packages}"
+msgstr "{message} Também foram baixados os pacotes necessários: {packages}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1168
+msgid "{message} Skipped packages not supported by this engine: {packages}"
+msgstr ""
+"{message} Foram ignorados os pacotes não compatíveis com este motor: "
+"{packages}"
+
+#: globalPlugins/googleTtsForNvda/voiceManager.py:1321
+msgid "{message} The current variant was reset to {voice}."
+msgstr "{message} A variante atual foi redefinida para {voice}."
+
+#: synthDrivers/googleTtsForNvda/voice_store.py:615
+msgid "{package} is already installed."
+msgstr "{package} já está instalado."
+
+#: globalPlugins/googleTtsForNvda/settings.py:696
+msgid "{runtime} ({status})"
+msgstr "{runtime} ({status})"
+
+#: globalPlugins/googleTtsForNvda/settings.py:550
+msgid ""
+"{runtime} was not found. Keeping the current Google TTS For NVDA Chromium "
+"browser runtime setting."
+msgstr ""
+"{runtime} não foi encontrado. A configuração atual do ambiente de execução "
+"do navegador Chromium do Google TTS Para NVDA será mantida."
+
+#: globalPlugins/googleTtsForNvda/settings.py:723
+msgid "{selectedStatus} Active Chromium browser runtime: {runtime}."
+msgstr ""
+"{selectedStatus} Ambiente de execução ativo do navegador Chromium: {runtime}."
+
+#: globalPlugins/googleTtsForNvda/settings.py:727
+msgid ""
+"{selectedStatus} Falling back to active Chromium browser runtime: {runtime}."
+msgstr ""
+"{selectedStatus} Usando como alternativa o ambiente de execução ativo do "
+"navegador Chromium: {runtime}."
+
+#: globalPlugins/googleTtsForNvda/settings.py:719
+msgid "{selectedStatus} No supported Chromium browser runtime was found."
+msgstr ""
+"{selectedStatus} Nenhum ambiente de execução compatível do navegador "
+"Chromium foi encontrado."
+
+#: globalPlugins/googleTtsForNvda/settings.py:985
+msgid "{voice} ({package})"
+msgstr "{voice} ({package})"

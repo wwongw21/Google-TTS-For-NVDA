@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "artifact": "Unicode sentence and latency segmentation test corpus",
+    "observations": [
+      "Sentence boundaries follow UCD Sentence_Terminal and locale-specific punctuation.",
+      "Sentence text is trimmed before it is emitted.",
+      "Long sentences are split into bounded latency segments."
+    ],
+    "scope": "Behavioral cases for Unicode sentence and latency segmentation."
+  },
+  "cases": [
+    {
+      "id": "en-us-quoted-question-and-title",
+      "category": "locale-punctuation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "Doctor Rivera asked, “Ready?” Then the test began.",
+      "expected": [
+        "Doctor Rivera asked, “Ready?”",
+        "Then the test began."
+      ]
+    },
+    {
+      "id": "vi-vn-common-abbreviations",
+      "category": "abbreviation",
+      "locale": "vi-VN",
+      "operation": "sentenceUnits",
+      "text": "TS. Nguyễn An làm việc tại TP. Hồ Chí Minh. Hôm nay anh ấy thử giọng.",
+      "expected": [
+        "TS.",
+        "Nguyễn An làm việc tại TP.",
+        "Hồ Chí Minh.",
+        "Hôm nay anh ấy thử giọng."
+      ]
+    },
+    {
+      "id": "de-de-common-abbreviations",
+      "category": "abbreviation",
+      "locale": "de-DE",
+      "operation": "sentenceUnits",
+      "text": "Dr. Weber wartet bzw. prüft weiter. Danach startet die Stimme.",
+      "expected": [
+        "Dr.",
+        "Weber wartet bzw.",
+        "prüft weiter.",
+        "Danach startet die Stimme."
+      ]
+    },
+    {
+      "id": "el-gr-tailored-question-mark",
+      "category": "locale-punctuation",
+      "locale": "el-GR",
+      "operation": "sentenceUnits",
+      "text": "Είναι έτοιμο; Ναι, ξεκινά.",
+      "expected": [
+        "Είναι έτοιμο;",
+        "Ναι, ξεκινά."
+      ]
+    },
+    {
+      "id": "ar-sa-question-mark",
+      "category": "locale-punctuation",
+      "locale": "ar-SA",
+      "operation": "sentenceUnits",
+      "text": "هل أنت جاهز؟ نعم، أنا جاهز.",
+      "expected": [
+        "هل أنت جاهز؟",
+        "نعم، أنا جاهز."
+      ]
+    },
+    {
+      "id": "ar-xa-unicode-sentence-terminal",
+      "category": "locale-punctuation",
+      "locale": "ar-XA",
+      "operation": "sentenceUnits",
+      "text": "هذه الجملة الأولى؞هذه الجملة الثانية؞",
+      "expected": [
+        "هذه الجملة الأولى؞",
+        "هذه الجملة الثانية؞"
+      ]
+    },
+    {
+      "id": "hi-in-danda",
+      "category": "locale-punctuation",
+      "locale": "hi-IN",
+      "operation": "sentenceUnits",
+      "text": "यह पहला वाक्य है। यह दूसरा वाक्य है।",
+      "expected": [
+        "यह पहला वाक्य है।",
+        "यह दूसरा वाक्य है।"
+      ]
+    },
+    {
+      "id": "ja-jp-closing-quote",
+      "category": "locale-punctuation",
+      "locale": "ja-JP",
+      "operation": "sentenceUnits",
+      "text": "「準備できた？」 次の文を読む。",
+      "expected": [
+        "「準備できた？」",
+        "次の文を読む。"
+      ]
+    },
+    {
+      "id": "zh-cn-fullwidth-punctuation",
+      "category": "locale-punctuation",
+      "locale": "zh-CN",
+      "operation": "sentenceUnits",
+      "text": "第一句准备好了吗？第二句现在开始！最后一句结束。",
+      "expected": [
+        "第一句准备好了吗？",
+        "第二句现在开始！",
+        "最后一句结束。"
+      ]
+    },
+    {
+      "id": "th-th-angkhan-khu",
+      "category": "locale-punctuation",
+      "locale": "th-TH",
+      "operation": "sentenceUnits",
+      "text": "ประโยคแรกจบแล้ว๚ประโยคที่สองเริ่มแล้ว๚",
+      "expected": [
+        "ประโยคแรกจบแล้ว๚",
+        "ประโยคที่สองเริ่มแล้ว๚"
+      ]
+    },
+    {
+      "id": "url-with-decimals",
+      "category": "url",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "Open https://example.com/docs/v1.2/index.html?scale=1.5 now. Then continue.",
+      "expected": [
+        "Open https://example.com/docs/v1.2/index.html?scale=1.5 now.",
+        "Then continue."
+      ]
+    },
+    {
+      "id": "emoji-zwj-between-sentences",
+      "category": "emoji",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "The family 👨‍👩‍👧‍👦 is ready! The rocket 🚀 launches now.",
+      "expected": [
+        "The family 👨‍👩‍👧‍👦 is ready!",
+        "The rocket 🚀 launches now."
+      ]
+    },
+    {
+      "id": "common-tailored-ellipsis",
+      "category": "locale-punctuation",
+      "locale": "und",
+      "operation": "sentenceUnits",
+      "text": "First thought… Second thought.",
+      "expected": [
+        "First thought…",
+        "Second thought."
+      ]
+    },
+    {
+      "id": "semicolon-remains-phrase-punctuation",
+      "category": "locale-punctuation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "The first clause continues; the second clause finishes.",
+      "expected": [
+        "The first clause continues; the second clause finishes."
+      ]
+    },
+    {
+      "id": "very-long-url-token",
+      "category": "url",
+      "locale": "und",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "prefix": "https://example.com/",
+        "pattern": "very-long-path-segment_1234567890/",
+        "repeat": 32,
+        "separator": "",
+        "suffix": "index.html?query=value#section"
+      },
+      "assert": {
+        "minSegmentCount": 5,
+        "maxSegmentLength": 220,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "cjk-long-no-space-text",
+      "category": "cjk",
+      "locale": "zh-CN",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "这是用于测试没有空格的长文本分段并保持语音尽快开始",
+        "repeat": 24,
+        "separator": ""
+      },
+      "assert": {
+        "minSegmentCount": 6,
+        "maxSegmentLength": 80,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "thai-long-no-space-text",
+      "category": "thai",
+      "locale": "th-TH",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "ข้อความภาษาไทยสำหรับทดสอบการแบ่งข้อความยาวโดยไม่มีช่องว่าง",
+        "repeat": 22,
+        "separator": ""
+      },
+      "assert": {
+        "minSegmentCount": 7,
+        "maxSegmentLength": 78,
+        "preservesNonWhitespace": true,
+        "noLeadingCombiningMark": true
+      }
+    },
+    {
+      "id": "mni-in-meetei-sentence-terminal",
+      "category": "locale-punctuation",
+      "locale": "mni-IN",
+      "operation": "sentenceUnits",
+      "text": "ꯑꯍꯥꯟꯕ ꯋꯥꯍꯩ꯫ꯑꯅꯤꯁꯨꯕ ꯋꯥꯍꯩ꯫",
+      "expected": [
+        "ꯑꯍꯥꯟꯕ ꯋꯥꯍꯩ꯫",
+        "ꯑꯅꯤꯁꯨꯕ ꯋꯥꯍꯩ꯫"
+      ]
+    },
+    {
+      "id": "emoji-zwj-long-text",
+      "category": "emoji",
+      "locale": "und",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "family 👨‍👩‍👧‍👦 rocket 🚀 celebration 🎉",
+        "repeat": 34,
+        "separator": " "
+      },
+      "assert": {
+        "minSegmentCount": 5,
+        "maxSegmentLength": 240,
+        "preservesNonWhitespace": true,
+        "forbidSegmentStartCharacters": ["‍", "️"],
+        "forbidSegmentEndCharacters": ["‍"]
+      }
+    },
+    {
+      "id": "long-latin-fast-first-segment",
+      "category": "long-sentence",
+      "locale": "en-US",
+      "operation": "latencySegments",
+      "fastFirstSegment": true,
+      "textBuilder": {
+        "pattern": "This deliberately long sentence has no terminal punctuation and keeps adding ordinary words for latency testing",
+        "repeat": 14,
+        "separator": " "
+      },
+      "assert": {
+        "minSegmentCount": 6,
+        "firstMaxLength": 64,
+        "maxSegmentLength": 240,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "es-es-inverted-punctuation",
+      "category": "locale-punctuation",
+      "locale": "es-ES",
+      "operation": "sentenceUnits",
+      "text": "¿Estás listo? ¡Sí, vamos!",
+      "expected": [
+        "¿Estás listo?",
+        "¡Sí, vamos!"
+      ]
+    },
+    {
+      "id": "fr-fr-abbreviation-monsieur",
+      "category": "abbreviation",
+      "locale": "fr-FR",
+      "operation": "sentenceUnits",
+      "text": "M. Dupont arrive. Madame est prête.",
+      "expected": [
+        "M. Dupont arrive.",
+        "Madame est prête."
+      ]
+    },
+    {
+      "id": "bg-bg-cyrillic-period",
+      "category": "locale-punctuation",
+      "locale": "bg-BG",
+      "operation": "sentenceUnits",
+      "text": "Това е първото изречение. Това е второто изречение.",
+      "expected": [
+        "Това е първото изречение.",
+        "Това е второто изречение."
+      ]
+    },
+    {
+      "id": "uk-ua-cyrillic-period",
+      "category": "locale-punctuation",
+      "locale": "uk-UA",
+      "operation": "sentenceUnits",
+      "text": "Це перше речення. Це друге речення.",
+      "expected": [
+        "Це перше речення.",
+        "Це друге речення."
+      ]
+    },
+    {
+      "id": "sat-ol-chiki-mucaad",
+      "category": "locale-punctuation",
+      "locale": "sat-IN",
+      "operation": "sentenceUnits",
+      "text": "ᱟᱨᱤᱛᱚᱞ ᱡᱚᱞᱟᱨ᱾ ᱡᱟᱦᱟᱢ ᱥᱟᱨᱤᱛᱚᱞ᱾",
+      "expected": [
+        "ᱟᱨᱤᱛᱚᱞ ᱡᱚᱞᱟᱨ᱾",
+        "ᱡᱟᱦᱟᱢ ᱥᱟᱨᱤᱛᱚᱞ᱾"
+      ]
+    },
+    {
+      "id": "mr-in-devanagari-danda",
+      "category": "locale-punctuation",
+      "locale": "mr-IN",
+      "operation": "sentenceUnits",
+      "text": "हे पहिले वाक्य आहे। हे दुसरे वाक्य आहे।",
+      "expected": [
+        "हे पहिले वाक्य आहे।",
+        "हे दुसरे वाक्य आहे।"
+      ]
+    },
+    {
+      "id": "ur-pk-arabic-question-mark",
+      "category": "locale-punctuation",
+      "locale": "ur-PK",
+      "operation": "sentenceUnits",
+      "text": "کیا آپ تیار ہیں؟ جی ہاں، میں تیار ہوں.",
+      "expected": [
+        "کیا آپ تیار ہیں؟",
+        "جی ہاں، میں تیار ہوں."
+      ]
+    },
+    {
+      "id": "cs-cz-abbreviation",
+      "category": "abbreviation",
+      "locale": "cs-CZ",
+      "operation": "sentenceUnits",
+      "text": "Dr. Novák přijde. Prof. Svoboda je tady.",
+      "expected": [
+        "Dr.",
+        "Novák přijde.",
+        "Prof.",
+        "Svoboda je tady."
+      ]
+    },
+    {
+      "id": "medium-latin-fast-first-segment-without-punctuation",
+      "category": "long-sentence",
+      "locale": "en-US",
+      "operation": "latencySegments",
+      "fastFirstSegment": true,
+      "text": "This medium length announcement deliberately contains no punctuation so its first audio can begin before the complete utterance has been generated by the browser engine",
+      "assert": {
+        "minSegmentCount": 2,
+        "firstMaxLength": 90,
+        "maxSegmentLength": 240,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "bn-in-bengali-danda",
+      "category": "locale-punctuation",
+      "locale": "bn-IN",
+      "operation": "sentenceUnits",
+      "text": "এটি প্রথম বাক্য। এটি দ্বিতীয় বাক্য।",
+      "expected": [
+        "এটি প্রথম বাক্য।",
+        "এটি দ্বিতীয় বাক্য।"
+      ]
+    },
+    {
+      "id": "ta-in-tamil-period",
+      "category": "locale-punctuation",
+      "locale": "ta-IN",
+      "operation": "sentenceUnits",
+      "text": "இது முதல் வாக்கியம். இது இரண்டாவது வாக்கியம்.",
+      "expected": [
+        "இது முதல் வாக்கியம்.",
+        "இது இரண்டாவது வாக்கியம்."
+      ]
+    },
+    {
+      "id": "te-in-telugu-period",
+      "category": "locale-punctuation",
+      "locale": "te-IN",
+      "operation": "sentenceUnits",
+      "text": "ఇది మొదటి వాక్యం. ఇది రెండవ వాక్యం.",
+      "expected": [
+        "ఇది మొదటి వాక్యం.",
+        "ఇది రెండవ వాక్యం."
+      ]
+    },
+    {
+      "id": "kn-in-kannada-period",
+      "category": "locale-punctuation",
+      "locale": "kn-IN",
+      "operation": "sentenceUnits",
+      "text": "ಇದು ಮೊದಲ ವಾಕ್ಯ. ಇದು ಎರಡನೇ ವಾಕ್ಯ.",
+      "expected": [
+        "ಇದು ಮೊದಲ ವಾಕ್ಯ.",
+        "ಇದು ಎರಡನೇ ವಾಕ್ಯ."
+      ]
+    },
+    {
+      "id": "ml-in-malayalam-period",
+      "category": "locale-punctuation",
+      "locale": "ml-IN",
+      "operation": "sentenceUnits",
+      "text": "ഇത് ആദ്യ വാക്യം. ഇത് രണ്ടാമത്തെ വാക്യം.",
+      "expected": [
+        "ഇത് ആദ്യ വാക്യം.",
+        "ഇത് രണ്ടാമത്തെ വാക്യം."
+      ]
+    },
+    {
+      "id": "gu-in-gujarati-period",
+      "category": "locale-punctuation",
+      "locale": "gu-IN",
+      "operation": "sentenceUnits",
+      "text": "આ પ્રથમ વાક્ય છે. આ બીજું વાક્ય છે.",
+      "expected": [
+        "આ પ્રથમ વાક્ય છે.",
+        "આ બીજું વાક્ય છે."
+      ]
+    },
+    {
+      "id": "pa-in-gurmukhi-period",
+      "category": "locale-punctuation",
+      "locale": "pa-IN",
+      "operation": "sentenceUnits",
+      "text": "ਇਹ ਪਹਿਲਾ ਵਾਕ ਹੈ. ਇਹ ਦੂਜਾ ਵਾਕ ਹੈ.",
+      "expected": [
+        "ਇਹ ਪਹਿਲਾ ਵਾਕ ਹੈ.",
+        "ਇਹ ਦੂਜਾ ਵਾਕ ਹੈ."
+      ]
+    },
+    {
+      "id": "si-lk-sinhala-period",
+      "category": "locale-punctuation",
+      "locale": "si-LK",
+      "operation": "sentenceUnits",
+      "text": "මෙය පළමු වාක්‍යයයි. මෙය දෙවන වාක්‍යයයි.",
+      "expected": [
+        "මෙය පළමු වාක්‍යයයි.",
+        "මෙය දෙවන වාක්‍යයයි."
+      ]
+    },
+    {
+      "id": "or-in-oriya-period",
+      "category": "locale-punctuation",
+      "locale": "or-IN",
+      "operation": "sentenceUnits",
+      "text": "ଏହା ପ୍ରଥମ ବାକ୍ୟ. ଏହା ଦ୍ୱିତୀୟ ବାକ୍ୟ.",
+      "expected": [
+        "ଏହା ପ୍ରଥମ ବାକ୍ୟ.",
+        "ଏହା ଦ୍ୱିତୀୟ ବାକ୍ୟ."
+      ]
+    },
+    {
+      "id": "ru-ru-cyrillic-period",
+      "category": "locale-punctuation",
+      "locale": "ru-RU",
+      "operation": "sentenceUnits",
+      "text": "Это первое предложение. Это второе предложение.",
+      "expected": [
+        "Это первое предложение.",
+        "Это второе предложение."
+      ]
+    },
+    {
+      "id": "he-il-hebrew-period",
+      "category": "locale-punctuation",
+      "locale": "he-IL",
+      "operation": "sentenceUnits",
+      "text": "זו המשפט הראשון. זו המשפט השני.",
+      "expected": [
+        "זו המשפט הראשון.",
+        "זו המשפט השני."
+      ]
+    },
+    {
+      "id": "km-kh-khmer-period",
+      "category": "locale-punctuation",
+      "locale": "km-KH",
+      "operation": "sentenceUnits",
+      "text": "នេះជាល្បែងទីមួយ។ នេះជាល្បែងទីពីរ។",
+      "expected": [
+        "នេះជាល្បែងទីមួយ។",
+        "នេះជាល្បែងទីពីរ។"
+      ]
+    },
+    {
+      "id": "ko-kr-korean-period",
+      "category": "locale-punctuation",
+      "locale": "ko-KR",
+      "operation": "sentenceUnits",
+      "text": "이것은 첫 번째 문장입니다. 이것은 두 번째 문장입니다.",
+      "expected": [
+        "이것은 첫 번째 문장입니다.",
+        "이것은 두 번째 문장입니다."
+      ]
+    },
+    {
+      "id": "hi-in-devanagari-long-text",
+      "category": "long-sentence",
+      "locale": "hi-IN",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "यह एक बहुत लंबा वाक्य है जिसमें बहुत सारे शब्द हैं और इसे पढ़ने में समय लगता है",
+        "repeat": 20,
+        "separator": " "
+      },
+      "assert": {
+        "minSegmentCount": 4,
+        "maxSegmentLength": 240,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "bn-in-bengali-long-text",
+      "category": "long-sentence",
+      "locale": "bn-IN",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "এটি একটি দীর্ঘ বাক্য যার মধ্যে অনেক শব্দ রয়েছে এবং এটি পড়তে সময় নেয়",
+        "repeat": 20,
+        "separator": " "
+      },
+      "assert": {
+        "minSegmentCount": 4,
+        "maxSegmentLength": 240,
+        "preservesNonWhitespace": true
+      }
+    },
+    {
+      "id": "en-us-nested-abbreviation-usa",
+      "category": "abbreviation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "She visited the U.S.A. last year. Now she is back.",
+      "expected": [
+        "She visited the U.S.A. last year.",
+        "Now she is back."
+      ]
+    },
+    {
+      "id": "en-us-mixed-abbreviation-and-sentence",
+      "category": "abbreviation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "Prof. Dr. Rivera arrived. The meeting started.",
+      "expected": [
+        "Prof.",
+        "Dr.",
+        "Rivera arrived.",
+        "The meeting started."
+      ]
+    },
+    {
+      "id": "en-us-url-with-short-scheme",
+      "category": "url",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "Open ftp://files.example.com/docs now. Then continue.",
+      "expected": [
+        "Open ftp://files.example.com/docs now.",
+        "Then continue."
+      ]
+    },
+    {
+      "id": "en-us-ellipsis-between-sentences",
+      "category": "locale-punctuation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "I was thinking... Then I decided to act.",
+      "expected": [
+        "I was thinking...",
+        "Then I decided to act."
+      ]
+    },
+    {
+      "id": "en-us-multiple-sentence-terminals",
+      "category": "locale-punctuation",
+      "locale": "en-US",
+      "operation": "sentenceUnits",
+      "text": "Wow!! Amazing? Yes.",
+      "expected": [
+        "Wow!!",
+        "Amazing?",
+        "Yes."
+      ]
+    },
+    {
+      "id": "zh-cn-no-space-with-punctuation",
+      "category": "cjk",
+      "locale": "zh-CN",
+      "operation": "latencySegments",
+      "fastFirstSegment": false,
+      "textBuilder": {
+        "pattern": "这是一段很长的中文文本，用于测试分段功能是否正常工作，包括标点符号处理",
+        "repeat": 16,
+        "separator": ""
+      },
+      "assert": {
+        "minSegmentCount": 4,
+        "maxSegmentLength": 80,
+        "preservesNonWhitespace": true,
+        "noLeadingCombiningMark": true
+      }
+    }
+  ]
+}
